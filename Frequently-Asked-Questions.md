@@ -1,5 +1,9 @@
 #### How do I interpret the direction of relations when documenting an ontology?
 
+If the relation has a mandatory direction given by its stereotype and the related classes, this direction should be used. In case the direction is still unclear (e.g., no mandatory direction, custom or missing stereotype), the model but be interpreted and a direction must be chosen. Relation's labels and reading directions can be highly informative in this case.
+
+Remember, however, to keep the original's reading direction of the relations at all times, as the reading direction and the relation's are not necessarily the same.
+
 #### How do I interpret the ontological natures of non-sortals classes (i.e., `«category»`, `«phaseMixin»`, `«roleMixin»`,`«historicalRoleMixin»`, and `«mixin»`) when documenting an ontology?
 
 #### How do I document stereotypes that are not part of the current OntoUML profile?
