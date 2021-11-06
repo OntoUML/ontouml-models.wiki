@@ -9,10 +9,6 @@ Remember, however, to keep the original's reading direction of the relations at 
 
 In 2018, changes were introduced to OntoUML allowing for non-sortal classes to have moments as instances. Therefore, if the model being documented was last updated prior to that, the instances of non-sortal classes should be assumed to be substantials (i.e., functional-complexes, collectives, or quantities), unless stated otherwise. You should also check the references of your source files, as they most likely incorporate these changes to OntoUML if they cite [this paper](https://link.springer.com/chapter/10.1007/978-3-030-00847-5_12) or some other recent one.
 
-### How to interpret the {frozen} constraint on attributes and relation ends?
-
-Some tools rename the `{readOnly}` constraint to `{frozen}`, in which case `{readOnly}` must be used. Other tools also instruction the `{addOnly}` constraint, but this one does not have a translation into OntoUML at the moment. Document `{addOnly}` in the same as in the original model.
-
 
 ### How do I document stereotypes that are not part of the current OntoUML profile?
 
@@ -30,3 +26,8 @@ If you believe some other stereotype mapping should be included to this table, f
 ### How should I layout diagram?
 
 Keep the diagrams as similar to the original ones as possible. The way that people build diagram also carries a lot of information that can be processed as well. Also, avoid applying automatic layouts as much as possible.
+
+
+### How to interpret the {frozen} constraint on attributes and relation ends?
+
+Some tools rename the `{readOnly}` constraint to `{frozen}`, in which case `{readOnly}` must be used. Other tools also instruction the `{addOnly}` constraint, but this one does not have a translation into OntoUML at the moment. Document `{addOnly}` in the same as in the original model.
