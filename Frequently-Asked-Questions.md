@@ -1,8 +1,8 @@
 ### How do I interpret the direction of relations when documenting an ontology?
 
-If the relation has a mandatory direction given by its stereotype and the related classes, this direction should be used. In case the direction is still unclear (e.g., no mandatory direction, custom or missing stereotype), the model but be interpreted and a direction must be chosen. Relation's labels and reading directions can be highly informative in this case.
+If the relation has a mandatory direction given by its stereotype and the related classes, this direction should be used. In case the direction is still unclear (e.g., no mandatory direction, custom, or missing stereotype), the model but be interpreted and a direction must be chosen. Relation labels and reading directions can be highly informative in this case.
 
-Remember, however, to keep the original's reading direction of the relations at all times, as the reading direction and the relation's are not necessarily the same.
+Remember, however, to keep the original's reading direction of the relations at all times, as the reading direction and the relations are not necessarily the same.
 
 
 ### How do I interpret the ontological natures of non-sortals classes (i.e., «category», «phaseMixin», «roleMixin», «historicalRoleMixin», and «mixin») when documenting an ontology?
@@ -12,9 +12,9 @@ In 2018, changes were introduced to OntoUML allowing for non-sortal classes to h
 
 ### How do I document stereotypes that are not part of the current OntoUML profile?
 
-Some stereotypes have been spelled in different ways throughout different publications, specially for concepts that were yet being developed. For consistency, document every stereotype like the presented in the original source files with the exception of the ones listed in the table below.
+Some stereotypes have been spelled in different ways throughout different publications, especially for concepts that were yet to be developed. For consistency, document every stereotype like the one presented in the original source files with the exception of the ones listed in the table below.
 
-If you believe some other stereotype mapping should be included to this table, fell free to open an [issue](https://github.com/unibz-core/ontouml-models/issues) reporting your suggestion.
+If you believe some other stereotype mapping should be included in this table, feel free to open an [issue](https://github.com/unibz-core/ontouml-models/issues) reporting your suggestion.
 
 | Original Stereotype | Translation into Current Profile |
 |---------------------|----------------------------------|
@@ -23,11 +23,11 @@ If you believe some other stereotype mapping should be included to this table, f
 | «hou» | «type» |
 | «universal» | «type» |
 
-### How should I layout diagram?
+### How should I layout a diagram?
 
-Keep the diagrams as similar to the original ones as possible. The way that people build diagram also carries a lot of information that can be processed as well. Also, avoid applying automatic layouts as much as possible.
+Keep the diagrams as similar to the original ones as possible. The way that people build diagrams also carries a lot of information that can be processed as well. Also, avoid applying automatic layouts as much as possible.
 
 
 ### How to interpret the {frozen} constraint on attributes and relation ends?
 
-Some tools rename the `{readOnly}` constraint to `{frozen}`, in which case `{readOnly}` must be used. Other tools also instruction the `{addOnly}` constraint, but this one does not have a translation into OntoUML at the moment. Document `{addOnly}` in the same as in the original model.
+Some tools rename the `{readOnly}` constraint to `{frozen}`, in which case `{readOnly}` must be used. Other tools also instruction the `{addOnly}` constraint, but this one does not have a translation into OntoUML at the moment. Document `{addOnly}` in the same way as in the original model.
