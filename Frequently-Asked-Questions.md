@@ -31,3 +31,8 @@ Keep the diagrams as similar to the original ones as possible. The way that peop
 ### How to interpret the {frozen} constraint on attributes and relation ends?
 
 Some tools rename the `{readOnly}` constraint to `{frozen}`, in which case `{readOnly}` must be used. Other tools also instruction the `{addOnly}` constraint, but this one does not have a translation into OntoUML at the moment. Document `{addOnly}` in the same way as in the original model.
+
+### How to interpret the {essential} and {inseparable} constraints on compositions and aggregations?
+
+For {essential}, set the part association end as `readOnly`.
+For {inseparable}, set the whole association end as `readOnly`.
