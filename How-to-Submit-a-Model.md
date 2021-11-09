@@ -44,3 +44,6 @@ Here are the steps required for submitting a model:
 > Populate the repository and create a pull request with your contribution
 
 > ...
+
+### 12. Resize files
+> Resize graph images by using [TinyPng](https://tinypng.com/)
