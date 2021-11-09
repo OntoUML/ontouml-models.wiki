@@ -35,4 +35,5 @@ Some tools rename the `{readOnly}` constraint to `{frozen}`, in which case `{rea
 ### How to interpret the {essential} and {inseparable} constraints on compositions and aggregations?
 
 For `{essential}`, set the part association end as `{readOnly}`.
+
 For `{inseparable}`, set the whole association end as `{readOnly}`.
