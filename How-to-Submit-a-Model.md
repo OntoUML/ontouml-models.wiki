@@ -33,7 +33,7 @@ Here are the steps required for submitting a model:
 11. Design model
 > Do not reinterpret the model you are recreating
 
-> Use the same stereotypes the authors used, with the exception of capitalization differences (e.g. _Subkind_ or _SubKind_ should be added as «subkind»)
+> Use the same stereotypes the authors used, with the exception of capitalization differences (e.g. _Subkind_ or _SubKind_ should be added as _subkind_)
 
 > Keep errors
 
