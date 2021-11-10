@@ -36,8 +36,8 @@ Each directory should contain data about a single ontology.
 
 The name of this directory should be either:
 
-- the 'name of the ontology + year', or 
-- the Google Scholar citation key of the main source publication. 
+- the 'name of the ontology + year' (e.g. `soccer-ontology2016`), or 
+- the Google Scholar citation key of the main source publication (e.g. `nardi2015commitment`). 
 
 It MUST contain the following files and folders:
 
@@ -47,6 +47,23 @@ It MUST contain the following files and folders:
 - `references.bib`: a file containing the Bibtex citation data for each publication about the ontology
 - `original diagrams/`: a folder containing figures of the diagrams created by the authors of the ontology 
 - `new diagrams/`: a folder containing figures of all diagrams redrawn on Visual Paradigm. 
+
+Here is what you ontology directory should look like:
+
+```txt
+nardi2015commitment/
+├── original diagrams/
+│   ├── diagram1.png
+│   ├── diagram2.png
+│   ├── diagram3.png
+├── new diagrams/
+│   ├── diagram1.png
+│   ├── diagram2.png
+│   ├── diagram3.png
+├── metadata.yaml
+├── ontology.json
+├── references.bib
+```
 
 The `metadata.yaml` file must follow the structure below:
 
@@ -64,42 +81,25 @@ main-source: "The BibTex id of the main source publication for the represented o
 style: "Which styles of representation were adopted in the ontology, for example, 'specialization', in the direct specialization UFO concepts, and 'stereotyping', in the use of OntoUML stereotypes."
 ```
 
-## Documentation Example
-
-For example, for the documentation of the UFO-S ontology, we should have the following folder structure:
-
-```txt
-nardi2015commitment/
-├── original diagrams/
-│   ├── diagram1.png
-│   ├── diagram2.png
-│   ├── diagram3.png
-├── new diagrams/
-│   ├── diagram1.png
-│   ├── diagram2.png
-│   ├── diagram3.png
-├── metadata.yaml
-├── ontology.json
-├── references.bib
-```
-
-The metadata file for UFO-S could be filled as follows:
+Here is what the `metadata.yaml` for the UFO-S ontology looks like:
 
 ```yaml
-title: "UFO-S"
+title: UFO-S
 created-at: 2013
 last-update: 2015
 domain:
-  - "services"
-editorial-notes: "The ontology was documented based on the version on the journal publication."
+  - services
+editorial-notes: The ontology was documented based on the version on the journal publication.
 types:
-  - "core"
-language: "en"
-purpose: "conceptual clarification"
-context: "research"
-main-source: "nardi2015commitment"
+  - core
+language: en
+purpose: 
+  - conceptual clarification
+context:
+  - research
+main-source: nardi2015commitment
 style:
-  - "ontouml"
+  - ontouml
 ```
 
 The contents of the BibTex references file can be as follows:
