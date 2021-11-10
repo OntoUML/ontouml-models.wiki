@@ -175,7 +175,7 @@ When listing the references of an ontology, please go through its citations on G
 
 Always document the latest version of the ontology.
 
-## Recreating an ontology on Visual Paradigm
+## How to recreate an ontology on Visual Paradigm
 
 We want this dataset to be as truthful as possible to the original ontologies.
 
