@@ -1,16 +1,20 @@
 Here are the steps required for submitting a model:
 
-### 1. Vpp editor installation:	
-> Install the [Visual Paradigm (Community Ed.) Editor](https://www.visual-paradigm.com/download/community.jsp)
+## Requirements
 
-### 2. OntoUML plugin installation:
-> Install the last version of the [Ontouml-js Vpp Plugin](https://github.com/OntoUML/ontouml-vp-plugin)
+* **Visual Paradigm**: A multi-platform modeling tool, in which models should be designed. You can get the community edition of Visual Paradigm [here](https://www.visual-paradigm.com/download/community.jsp).
 
-### 3. Create a GitHub account:
-> A [GitHub](https://github.com/) account is mandatory to play the role of ontouml-model repository contributor
+* **OntoUML Plugin**: An extension of Visual Paradigm that adds support for OntoUML modeling and services. You can download the latest version of the plugin [here](https://github.com/OntoUML/ontouml-vp-plugin).
 
-### 4. Create a GitHub branch:
-> Create a branch from the main repository to share the updates with other people from the model dev. team. Detailed instructions are available [here](https://github.com/unibz-core/ontouml-models)
+* **Git**: A distributed version control system.
+
+* **GitHub**: A provider of Internet hosting for software development and version control using Git. You will need a GitHub account to submit your models, which you can create [here](https://github.com/signup).
+
+* **Git Client (OPTIONAL)**: To help
+
+## How to submit a model
+
+1. Fork the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository. If you don't know how to do that, check out [these](https://docs.github.com/get-started/quickstart/fork-a-repo) instructions.
 
 ### 5. Clone a repository on your computer:
 > When you create a repository on [GitHub](https://github.com/), it exists as a remote repository. You can clone your repository to create a local copy on your computer and sync between the two locations. Detailed instructions are available [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
