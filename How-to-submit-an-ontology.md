@@ -186,15 +186,17 @@ So, please remember to:
 * Use the same stereotypes the authors used, with the exception of:
   
   * Capitalization differences (e.g. «Subkind» or «SubKind» should be added as «subkind»)
-  * The renamed stereotypes listed [here]()
+  * Renamed stereotypes (see list [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions#how-do-i-document-stereotypes-that-are-not-part-of-the-current-ontouml-profile))
 
 * Keep syntactical and grammatical errors.
 
-* Recreate only the diagrams created by the authors. When the ontology was presented in a paper, create on diagram per figure containing a fragment of the ontology.
+* Create only the diagrams created by the authors. If the ontology is presented in a paper, create one diagram per figure containing a fragment of the ontology.
 
 * Stick with the original diagram layout as much as possible, including crossing lines and "ugly" layout decisions.
 
 * Keep the original language used in the model.
+
+Frequent questions on recreating ontologies in Visual Paradigm are available [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions).
 
 ## Diagram images
 
