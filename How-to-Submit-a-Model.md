@@ -18,7 +18,7 @@ Here are the steps required for submitting a model:
 
 2. Clone your forked repository in your computer. You can do this via a terminal (instructions [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)), or via your Git client.
 
-3. Add your model files according to [these]() instructions
+3. Create your model directory according to [these](#how-to-structure-a-model-directory) instructions
 
 4. Commit your local changes.
 
@@ -28,7 +28,100 @@ As you commit changes to your project locally, you can push those changes to Git
 6. Open a pull request. 
 Create a pull request to propose and collaborate on changes to a repository. These changes are proposed in a branch, which ensures that the default branch only contains finished and approved work. Detailed instructions are available [here](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 
-## Model folders
+## How to structure an ontology directory
+
+Each directory should contain data about a single ontology.
+
+The name of this directory should be either:
+
+- the 'name of the ontology + year', or 
+- the Google Scholar citation key of the main source publication. 
+
+It MUST contain the following files and folders:
+
+- `metadata.yaml`: a file containing the metadata on the ontology (see more details below)
+- `ontology.vpp`: a file containing the Visual Paradigm project of the ontology
+- `ontology.json`: a file containing the JSON serialization of the ontology exported via the OntoUML Plugin for Visual Paradigm
+- `references.bib`: a file containing the Bibtex citation data for each publication about the ontology
+- `original diagrams/`: a folder containing figures of the diagrams created by the authors of the ontology 
+- `new diagrams/`: a folder containing figures of all diagrams redrawn on Visual Paradigm. 
+
+The `metadata.yaml` file must follow the structure below:
+
+```yaml
+title: "A title of the ontology if available."
+created-at: "The year of the first publication of the ontology."
+last-update: "The year of the most recent publication of the ontology, if different."
+domain: "The list of domains covered in the ontology"
+editorial-notes: "A block of text with notes of the ontology documentation process"
+types: "The types that apply to the ontology, either claimed by the authors or assessed by the documenting researcher. Examples 'core', 'domain', 'application'."
+language: "The language in which the labels of the ontology are written. This field should use IANA's standard for language tags (e.g., 'en' for English, and 'pt-br' for Brazilian Portuguese). See the full list at https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry"
+purpose: "The purpose for the development of the ontology (e.g., 'conceptual clarification', or 'database design')"
+context: "The context of the ontology's development (e.g., 'research', 'industry', and 'classroom')."
+main-source: "The BibTex id of the main source publication for the represented ontology."
+style: "Which styles of representation were adopted in the ontology, for example, 'specialization', in the direct specialization UFO concepts, and 'stereotyping', in the use of OntoUML stereotypes."
+```
+
+## Documentation Example
+
+For example, for the documentation of the UFO-S ontology, we should have the following folder structure:
+
+```txt
+nardi2015commitment/
+├── original diagrams/
+│   ├── diagram1.png
+│   ├── diagram2.png
+│   ├── diagram3.png
+├── new diagrams/
+│   ├── diagram1.png
+│   ├── diagram2.png
+│   ├── diagram3.png
+├── metadata.yaml
+├── ontology.json
+├── references.bib
+```
+
+The metadata file for UFO-S could be filled as follows:
+
+```yaml
+title: "UFO-S"
+created-at: 2013
+last-update: 2015
+domain:
+  - "services"
+editorial-notes: "The ontology was documented based on the version on the journal publication."
+types:
+  - "core"
+language: "en"
+purpose: "conceptual clarification"
+context: "research"
+main-source: "nardi2015commitment"
+style:
+  - "ontouml"
+```
+
+The contents of the BibTex references file can be as follows:
+
+```bibtex
+@inproceedings{nardi2013towards,
+  title={Towards a commitment-based reference ontology for services},
+  author={Nardi, Julio Cesar and de Almeida Falbo, Ricardo and Almeida, Jo{\~a}o Paulo A and Guizzardi, Giancarlo and Pires, Lu{\'\i}s Ferreira and van Sinderen, Marten J and Guarino, Nicola},
+  booktitle={2013 17th IEEE International Enterprise Distributed Object Computing Conference},
+  pages={175--184},
+  year={2013},
+  organization={IEEE}
+}
+
+@article{nardi2015commitment,
+  title={A commitment-based reference ontology for services},
+  author={Nardi, Julio Cesar and de Almeida Falbo, Ricardo and Almeida, Jo{\~a}o Paulo A and Guizzardi, Giancarlo and Pires, Lu{\'\i}s Ferreira and van Sinderen, Marten J and Guarino, Nicola and Fonseca, Claudenir Morais},
+  journal={Information systems},
+  volume={54},
+  pages={263--288},
+  year={2015},
+  publisher={Elsevier}
+}
+```
 
 1. Create models repository:	
 > Create a folder fot each assigned model and populate the folder according to the guidelines provided by the README.md file at the main github project url. Detailed instructions are available [here](https://github.com/unibz-core/ontouml-models)
