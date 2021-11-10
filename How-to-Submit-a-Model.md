@@ -10,17 +10,17 @@
 
 * **Git Client (OPTIONAL)**: To help you use Git, you can use a desktop client. Good free alternatives are [GitHub Desktop](https://desktop.github.com/) and [GitKraken](https://www.gitkraken.com/download).
 
-## How to submit a model
+## How to submit an ontology
 
 1. Fork the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository. Detailed instructions are available [here](https://docs.github.com/get-started/quickstart/fork-a-repo).
 
 2. Clone your forked repository into your computer. You can do this via a terminal (instructions [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)) or a Git client.
 
-3. Create your model directory according to [these](#how-to-structure-a-model-directory) instructions
+3. Create your ontology directory according to [these](#how-to-structure-a-model-directory) instructions
 
 4. Commit your local changes.
 
-5. Push your local changes to Github	
+5. Push your local changes to Github.
 As you commit changes to your project locally, you can push those changes to GitHub so that others may access them from the remote repository. Detailed instructions are available [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/pushing-changes-to-github)
 
 6. Open a pull request. 
@@ -28,7 +28,7 @@ Create a pull request to propose and collaborate on changes to a repository. The
 
     **Please create one pull request per ontology.**
 
-7. A moderator will review your submission and, if it complies to the guidelines listed below, will accept it and merge it into the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository.
+7. A moderator will review your submission and, if it complies to the guidelines listed below, will accept it and merge it into the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
 
 ## How to structure an ontology directory
 
@@ -65,7 +65,7 @@ nardi2015commitment/
 ├── references.bib
 ```
 
-The `metadata.yaml` file must follow the structure below:
+The `metadata.yaml` file must have the following fields:
 
 ```yaml
 title: "A title of the ontology if available."
@@ -73,15 +73,15 @@ created-at: "The year of the first publication of the ontology."
 last-update: "The year of the most recent publication of the ontology, if different."
 domain: "The list of domains covered in the ontology"
 editorial-notes: "A block of text with notes of the ontology documentation process"
-types: "The types that apply to the ontology, either claimed by the authors or assessed by the documenting researcher. Examples 'core', 'domain', 'application'."
+types: "The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting researcher. Examples 'core', 'domain', 'application'."
 language: "The language in which the labels of the ontology are written. This field should use IANA's standard for language tags (e.g., 'en' for English, and 'pt-br' for Brazilian Portuguese). See the full list at https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry"
-purpose: "The purpose for the development of the ontology (e.g., 'conceptual clarification', or 'database design')"
-context: "The context of the ontology's development (e.g., 'research', 'industry', and 'classroom')."
+purpose: "The list of purposes which motivated the development of the ontology (e.g., 'conceptual clarification', 'database design')"
+context: "The list of contexts in which the ontology was developed (e.g., 'research', 'industry', and 'classroom')."
 main-source: "The BibTex id of the main source publication for the represented ontology."
-style: "Which styles of representation were adopted in the ontology, for example, 'specialization', in the direct specialization UFO concepts, and 'stereotyping', in the use of OntoUML stereotypes."
+style: "The list of styles of representation adopted in the ontology. Use 'ontouml' if the ontology was designed only using OntoUML stereotypes. Use 'ufo' if the ontology was developed by extending UFO concepts. It may be possible that both styles are adopted in an ontology."
 ```
 
-Here is what the `metadata.yaml` for the UFO-S ontology looks like:
+Here is what the `metadata.yaml` file for the UFO-S ontology looks like:
 
 ```yaml
 title: UFO-S
@@ -102,7 +102,7 @@ style:
   - ontouml
 ```
 
-The contents of the BibTex references file can be as follows:
+Here is what the `references.bib` file for the UFO-S ontology looks like:
 
 ```bibtex
 @inproceedings{nardi2013towards,
