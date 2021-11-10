@@ -65,7 +65,7 @@ nardi2015commitment/
 ├── references.bib
 ```
 
-The `metadata.yaml` file must have the following fields:
+A `metadata.yaml` file must have the following fields:
 
 ```yaml
 title: "A title of the ontology if available."
