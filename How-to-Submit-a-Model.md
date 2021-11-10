@@ -4,25 +4,28 @@ Here are the steps required for submitting a model:
 
 * **Visual Paradigm**: A multi-platform modeling tool, in which models should be designed. You can get the community edition of Visual Paradigm [here](https://www.visual-paradigm.com/download/community.jsp).
 
-* **OntoUML Plugin**: An extension of Visual Paradigm that adds support for OntoUML modeling and services. You can download the latest version of the plugin [here](https://github.com/OntoUML/ontouml-vp-plugin).
+* **OntoUML Plugin**: An extension of Visual Paradigm that adds support for OntoUML modeling. You can download the latest version of the plugin [here](https://github.com/OntoUML/ontouml-vp-plugin).
 
 * **Git**: A distributed version control system.
 
 * **GitHub**: A provider of Internet hosting for software development and version control using Git. You will need a GitHub account to submit your models, which you can create [here](https://github.com/signup).
 
-* **Git Client (OPTIONAL)**: To help
+* **Git Client (OPTIONAL)**: To help you use Git, you can use a desktop client. Good free alternatives are [GitHub Desktop](https://desktop.github.com/) and [GitKraken](https://www.gitkraken.com/download).
 
 ## How to submit a model
 
-1. Fork the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository. If you don't know how to do that, check out [these](https://docs.github.com/get-started/quickstart/fork-a-repo) instructions.
+1. Fork the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository. Detailed instructions are available [here](https://docs.github.com/get-started/quickstart/fork-a-repo).
 
-### 5. Clone a repository on your computer:
-> When you create a repository on [GitHub](https://github.com/), it exists as a remote repository. You can clone your repository to create a local copy on your computer and sync between the two locations. Detailed instructions are available [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+2. Clone your forked repository in your computer. You can do this via a terminal (instructions [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)), or via your Git client.
+
+3. Add your model files according to [these]() instructions
+
+4. Commit your local changes and push.
 
 ### 6. Commit and push changes:	
 > As you commit changes to your project locally, you can push those changes to GitHub so that others may access them from the remote repository. Detailed instructions are available [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/pushing-changes-to-github)
 
-### 7. Create a pull request:
+7. Create a pull request. 
 > Create a pull request to propose and collaborate on changes to a repository. These changes are proposed in a branch, which ensures that the default branch only contains finished and approved work. Detailed instructions are available [here](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 
 ### 8. Create models repository:	
