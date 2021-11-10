@@ -67,18 +67,61 @@ author2015title/
 
 A `metadata.yaml` file must have the following fields:
 
-* `title`: The title of the ontology. Optional.
-* `created-at`: The year of the first publication of the ontology. Optional.
-* `last-update`: The year of the most recent publication of the ontology, if different from `creation-year`. Optional.
-* `domain`: The list of domains covered in the ontology. Mandatory.
-* `editorial-notes`: Notes on the ontology documentation process. Optional.
-* `types`: "The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting researcher. Examples 'core', 'domain', 'application'."
-* `language`: "The language in which the labels of the ontology are written. This field should use IANA's standard for language tags (e.g., 'en' for English, and 'pt-br' for Brazilian Portuguese). See the full list at https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry"
-* `purpose`: "The list of purposes which motivated the development of the ontology (e.g., 'conceptual clarification', 'database design')"
-* `context`: "The list of contexts in which the ontology was developed (e.g., 'research', 'industry', and 'classroom')."
-* `main-source`: "The BibTex id of the main source publication for the represented ontology."
-* `style`: "The list of styles of representation adopted in the ontology. Use 'ontouml' if the ontology was designed only using OntoUML stereotypes. Use 'ufo' if the ontology was developed by extending UFO concepts. It may be possible that both styles are adopted in an ontology."
+* `title`: The title of the ontology as given by its authors or by the documenting person.
+  * Mandatory field
+  * Examples: `UFO-S`, `Common Ontology of Value and Risk`, `Music Ontology Refactored` 
+
+* `created-at`: The year of the first publication of the ontology. 
+  * Optional field
+  * Example: `2014`
+
+* `last-update`: The year of the most recent publication of the ontology, if different from `creation-year`.
+  * Optional field
+  * Examples: `2018`
+
+* `domain`: The list of domains covered in the ontology. 
+  * Mandatory field
+  * Examples: `services`, `value`, `risk`, `music`
+
+* `editorial-notes`: Notes on the ontology documentation process.
+  * Optional field
+  * Example: `Ontology was originally designed in Portuguese.`
+
+* `types`: The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting person. 
+  * Mandatory field
+  * Examples: `core`, `domain`, `application`
+
+* `language`: The language in which the labels of the ontology are written. This field should use IANA's standard for language tags, which are listed [here](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry).
+  * Mandatory field
+  * Examples: `en` for English, `pt-br` for Brazilian Portuguese
+
+* `purpose`: The list of goals that motivated the development of the ontology
+  * Optional field
+  * Examples: `conceptual clarification`, `database design`, `api design`, `interoperability`
+
+* `context`: The list of contexts in which the ontology was developed
+  * Optional field
+  * Examples: `research`, `industry`, `classroom`
+
+* `main-source`: The BibTex id of the main source publication for the ontology, which should be available in `references.bib`
+  * Optional field
+  * Examples: `nardi2015commitment`
+
+* `style`: The list of representation styles adopted in the ontology. 
+  * Mandatory field
+  * Examples: `ontouml` if the ontology was designed only using OntoUML stereotypes; `ufo` if the ontology was developed by extending UFO concepts.
+
 * `urls`: An object listing URLs of related resources to the documented ontology.
+  * Optional field
+  * Examples: `github: "https://github.com/unibz-core/UFO-S"`
+
+Note that optional fields should be kept in the file without any value, as the editorial-note shown below:
+
+```yaml
+title: My Ontology
+created-at: 2013
+editorial-note:  
+```
 
 Here is what the `metadata.yaml` file for the UFO-S ontology would look like:
 
