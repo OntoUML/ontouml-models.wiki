@@ -12,7 +12,7 @@
 
 ## How to submit an ontology
 
-1. Fork the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository. Detailed instructions are available [here](https://docs.github.com/get-started/quickstart/fork-a-repo).
+1. Fork the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Detailed instructions are available [here](https://docs.github.com/get-started/quickstart/fork-a-repo).
 
 2. Clone your forked repository into your computer. You can do this via a terminal (instructions [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)) or a Git client.
 
@@ -28,7 +28,7 @@ Create a pull request to propose and collaborate on changes to a repository. The
 
     **Please create one pull request per ontology.**
 
-7. A moderator will review your submission and, if it complies to the guidelines listed below, will accept it and merge it into the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
+7. A moderator will review your submission and, if it complies to the guidelines listed below, will accept it and merge it into the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
 
 ## How to structure an ontology directory
 
@@ -72,12 +72,12 @@ A `metadata.yaml` file must have the following fields:
 * `last-update`: The year of the most recent publication of the ontology, if different from `creation-year`. Optional.
 * `domain`: The list of domains covered in the ontology. Mandatory.
 * `editorial-notes`: Notes on the ontology documentation process. Optional.
-* `types: "The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting researcher. Examples 'core', 'domain', 'application'."
-* `language: "The language in which the labels of the ontology are written. This field should use IANA's standard for language tags (e.g., 'en' for English, and 'pt-br' for Brazilian Portuguese). See the full list at https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry"
-* `purpose: "The list of purposes which motivated the development of the ontology (e.g., 'conceptual clarification', 'database design')"
-* `context: "The list of contexts in which the ontology was developed (e.g., 'research', 'industry', and 'classroom')."
-* `main-source: "The BibTex id of the main source publication for the represented ontology."
-* `style: "The list of styles of representation adopted in the ontology. Use 'ontouml' if the ontology was designed only using OntoUML stereotypes. Use 'ufo' if the ontology was developed by extending UFO concepts. It may be possible that both styles are adopted in an ontology."
+* `types`: "The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting researcher. Examples 'core', 'domain', 'application'."
+* `language`: "The language in which the labels of the ontology are written. This field should use IANA's standard for language tags (e.g., 'en' for English, and 'pt-br' for Brazilian Portuguese). See the full list at https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry"
+* `purpose`: "The list of purposes which motivated the development of the ontology (e.g., 'conceptual clarification', 'database design')"
+* `context`: "The list of contexts in which the ontology was developed (e.g., 'research', 'industry', and 'classroom')."
+* `main-source`: "The BibTex id of the main source publication for the represented ontology."
+* `style`: "The list of styles of representation adopted in the ontology. Use 'ontouml' if the ontology was designed only using OntoUML stereotypes. Use 'ufo' if the ontology was developed by extending UFO concepts. It may be possible that both styles are adopted in an ontology."
 * `urls`: An object listing URLs of related resources to the documented ontology.
 
 Here is what the `metadata.yaml` file for the UFO-S ontology would look like:
@@ -126,6 +126,8 @@ Here is what the `references.bib` file for the UFO-S ontology would look like:
 }
 ```
 
+## Step-by-step
+
 1. Create models repository:	
 > Create a folder fot each assigned model and populate the folder according to the guidelines provided by the README.md file at the main github project url. Detailed instructions are available [here](https://github.com/unibz-core/ontouml-models)
 
@@ -135,7 +137,7 @@ Here is what the `references.bib` file for the UFO-S ontology would look like:
 3. Check related papers
 > Before documenting a paper, it is worth it to go through its citations on Google Scholar and check whether other papers should be included as parts of the same ontology
 
-4 11. Design model
+4 Design model
 > Do not reinterpret the model you are recreating
 
 > Use the same stereotypes the authors used, with the exception of capitalization differences (e.g. _Subkind_ or _SubKind_ should be added as _subkind_)
@@ -145,6 +147,8 @@ Here is what the `references.bib` file for the UFO-S ontology would look like:
 > Create "Model" folder
 
 > Create a diagram for each view (these usually map into modules described in the reference paper)
+
+> Keep the original diagrams' layout as much as possible
 
 > Populate the repository and create a pull request with your contribution
 
