@@ -1,5 +1,3 @@
-Here are the steps required for submitting a model:
-
 ## Requirements
 
 * **Visual Paradigm**: A multi-platform modeling tool, in which models should be designed. You can get the community edition of Visual Paradigm [here](https://www.visual-paradigm.com/download/community.jsp).
@@ -16,7 +14,7 @@ Here are the steps required for submitting a model:
 
 1. Fork the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository. Detailed instructions are available [here](https://docs.github.com/get-started/quickstart/fork-a-repo).
 
-2. Clone your forked repository in your computer. You can do this via a terminal (instructions [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)), or via your Git client.
+2. Clone your forked repository into your computer. You can do this via a terminal (instructions [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)) or a Git client.
 
 3. Create your model directory according to [these](#how-to-structure-a-model-directory) instructions
 
@@ -27,6 +25,10 @@ As you commit changes to your project locally, you can push those changes to Git
 
 6. Open a pull request. 
 Create a pull request to propose and collaborate on changes to a repository. These changes are proposed in a branch, which ensures that the default branch only contains finished and approved work. Detailed instructions are available [here](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
+
+    **Please create one pull request per ontology.**
+
+7. A moderator will review your submission and, if it complies to the guidelines listed below, will accept it and merge it into the [`onto-models`](https://github.com/unibz-core/ontouml-models) repository.
 
 ## How to structure an ontology directory
 
