@@ -32,7 +32,7 @@ Create a pull request to propose and collaborate on changes to a repository. The
 
 ## How to structure an ontology directory
 
-Each directory should contain data about a single ontology.
+Each directory regards a single ontology.
 
 The name of this directory should be either:
 
@@ -115,7 +115,9 @@ A `metadata.yaml` file must have the following fields:
   * Optional field
   * Examples: `github: "https://github.com/unibz-core/UFO-S"`
 
-Note that optional fields should be kept in the file without any value, as the editorial-note shown below:
+Note that optional fields should be kept in the file without any value, as `editorial-note` shown below. 
+
+Please refrain from using `null` and `""` (empty string).
 
 ```yaml
 title: My Ontology
@@ -169,33 +171,38 @@ Here is what the `references.bib` file for the UFO-S ontology would look like:
 }
 ```
 
-## Step-by-step
+When listing the references of an ontology, please go through its citations on Google Scholar to see if there are updates or extensions by the same authors. 
 
-1. Create models repository:	
-> Create a folder fot each assigned model and populate the folder according to the guidelines provided by the README.md file at the main github project url. Detailed instructions are available [here](https://github.com/unibz-core/ontouml-models)
+Always document the latest version of the ontology.
 
-2. Check the gold standard	
-> Use gold standard model (which is already created according to shared principles) [here]() as reference standard
+## Recreating an ontology on Visual Paradigm
 
-3. Check related papers
-> Before documenting a paper, it is worth it to go through its citations on Google Scholar and check whether other papers should be included as parts of the same ontology
+We want this dataset to be as truthful as possible to the original ontologies.
 
-4 Design model
-> Do not reinterpret the model you are recreating
+So, please remember to:
 
-> Use the same stereotypes the authors used, with the exception of capitalization differences (e.g. _Subkind_ or _SubKind_ should be added as _subkind_)
+* Not reinterpret the model you are recreating.
 
-> Keep errors
+* Use the same stereotypes the authors used, with the exception of:
+  
+  * Capitalization differences (e.g. «Subkind» or «SubKind» should be added as «subkind»)
+  * The renamed stereotypes listed [here]()
 
-> Create "Model" folder
+* Keep syntactical and grammatical errors.
 
-> Create a diagram for each view (these usually map into modules described in the reference paper)
+* Recreate only the diagrams created by the authors. When the ontology was presented in a paper, create on diagram per figure containing a fragment of the ontology.
 
-> Keep the original diagrams' layout as much as possible
+* Stick with the original diagram layout as much as possible, including crossing lines and "ugly" layout decisions.
 
-> Populate the repository and create a pull request with your contribution
+* Keep the original language used in the model.
 
-> ...
+## Diagram images
 
-5. Resize files
-> Resize graph images by using [TinyPng](https://tinypng.com/)
+* Use Visual Paradigm's embedded feature to export diagrams. It can be found on the `Project` > `Export` > `Diagrams as Image`. Please select the following options:
+  * Export type: `PNG with Background`
+  * DPI: `300`
+  * Graphics Antialiasing: `checked`
+  * Text Antialiasing: `checked`
+ 
+
+* Please reduce the size of original and new diagrams using the [TinyPng](https://tinypng.com/) service.
