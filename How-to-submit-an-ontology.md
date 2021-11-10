@@ -51,7 +51,7 @@ It MUST contain the following files and folders:
 Here is what you ontology directory should look like:
 
 ```txt
-nardi2015commitment/
+author2015title/
 ├── original diagrams/
 │   ├── diagram1.png
 │   ├── diagram2.png
@@ -67,21 +67,20 @@ nardi2015commitment/
 
 A `metadata.yaml` file must have the following fields:
 
-```yaml
-title: "A title of the ontology if available."
-created-at: "The year of the first publication of the ontology."
-last-update: "The year of the most recent publication of the ontology, if different."
-domain: "The list of domains covered in the ontology"
-editorial-notes: "A block of text with notes of the ontology documentation process"
-types: "The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting researcher. Examples 'core', 'domain', 'application'."
-language: "The language in which the labels of the ontology are written. This field should use IANA's standard for language tags (e.g., 'en' for English, and 'pt-br' for Brazilian Portuguese). See the full list at https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry"
-purpose: "The list of purposes which motivated the development of the ontology (e.g., 'conceptual clarification', 'database design')"
-context: "The list of contexts in which the ontology was developed (e.g., 'research', 'industry', and 'classroom')."
-main-source: "The BibTex id of the main source publication for the represented ontology."
-style: "The list of styles of representation adopted in the ontology. Use 'ontouml' if the ontology was designed only using OntoUML stereotypes. Use 'ufo' if the ontology was developed by extending UFO concepts. It may be possible that both styles are adopted in an ontology."
-```
+* `title`: The title of the ontology. Optional.
+* `created-at`: The year of the first publication of the ontology. Optional.
+* `last-update`: The year of the most recent publication of the ontology, if different from `creation-year`. Optional.
+* `domain`: The list of domains covered in the ontology. Mandatory.
+* `editorial-notes`: Notes on the ontology documentation process. Optional.
+* `types: "The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting researcher. Examples 'core', 'domain', 'application'."
+* `language: "The language in which the labels of the ontology are written. This field should use IANA's standard for language tags (e.g., 'en' for English, and 'pt-br' for Brazilian Portuguese). See the full list at https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry"
+* `purpose: "The list of purposes which motivated the development of the ontology (e.g., 'conceptual clarification', 'database design')"
+* `context: "The list of contexts in which the ontology was developed (e.g., 'research', 'industry', and 'classroom')."
+* `main-source: "The BibTex id of the main source publication for the represented ontology."
+* `style: "The list of styles of representation adopted in the ontology. Use 'ontouml' if the ontology was designed only using OntoUML stereotypes. Use 'ufo' if the ontology was developed by extending UFO concepts. It may be possible that both styles are adopted in an ontology."
+* `urls`: An object listing URLs of related resources to the documented ontology.
 
-Here is what the `metadata.yaml` file for the UFO-S ontology looks like:
+Here is what the `metadata.yaml` file for the UFO-S ontology would look like:
 
 ```yaml
 title: UFO-S
@@ -100,9 +99,11 @@ context:
 main-source: nardi2015commitment
 style:
   - ontouml
+urls:
+  github: "https://github.com/unibz-core/UFO-S"
 ```
 
-Here is what the `references.bib` file for the UFO-S ontology looks like:
+Here is what the `references.bib` file for the UFO-S ontology would look like:
 
 ```bibtex
 @inproceedings{nardi2013towards,
