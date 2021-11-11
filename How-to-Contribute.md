@@ -199,7 +199,9 @@ So, please remember to:
 
 * Only assume that a generalization set exists in the original model if it represented as a label or via constraints (`{disjoint, complete }`)
 
-![GS](https://user-images.githubusercontent.com/2519935/141315565-1ee2e7db-25ed-458e-a739-0543f3531063.png)
+<img src="https://user-images.githubusercontent.com/2519935/141315565-1ee2e7db-25ed-458e-a739-0543f3531063.png" 
+  alt="Examples and counterexamples of the representation of generalization sets in OntoUML diagrams."
+  width="700"/>
 
 * If only the label of a generalization set is shown in a diagram, assume that it is `isDisjoint = false` and `isCovering = false`. 
 
