@@ -98,7 +98,7 @@ A `metadata.yaml` file must have the following fields:
   * Optional field
   * Examples: `conceptual clarification`, `database design`, `api design`, `interoperability`
 
-* `context`: The list of contexts in which the ontology was developed
+* `context`: The list of contexts in which the ontology was developed represented as an array
   * Optional field
   * Examples: `research`, `industry`, `classroom`
 
