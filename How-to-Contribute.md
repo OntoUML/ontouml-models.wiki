@@ -205,6 +205,8 @@ So, please remember to:
 
 Frequent questions on recreating ontologies in Visual Paradigm are available [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions).
 
+* If the multiplicity on an association end is not visible, it MUST be set to `unspecified` in the recreated diagram.
+
 ## Diagram images
 
 * Use Visual Paradigm's embedded feature to export diagrams. It can be found on the `Project` > `Export` > `Diagrams as Image`. Please select the following options:
