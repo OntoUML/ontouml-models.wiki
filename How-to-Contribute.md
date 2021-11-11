@@ -26,7 +26,7 @@
 
     **Please create one pull request per ontology.**
 
-7. A moderator will review your submission and, if it complies to the guidelines listed below, will accept it and merge it into the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
+7. A moderator will review your submission and, if it complies with the guidelines listed below, will accept it and merge it into the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
 
 ## How to structure an ontology directory
 
