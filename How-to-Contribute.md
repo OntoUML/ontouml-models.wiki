@@ -197,6 +197,12 @@ So, please remember to:
 
 * Add any notes, constraints, and rules present in the original model as notes in the new model.
 
+* Only assume that a generalization set exists in the original model if it represented as a label or via constraints (`{disjoint, complete }`)
+
+![GS](https://user-images.githubusercontent.com/2519935/141315565-1ee2e7db-25ed-458e-a739-0543f3531063.png)
+
+* If only the label of a generalization set is shown in a diagram, assume that it is `isDisjoint = false` and `isCovering = false`. 
+
 Frequent questions on recreating ontologies in Visual Paradigm are available [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions).
 
 ## Diagram images
