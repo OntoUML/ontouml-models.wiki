@@ -59,6 +59,7 @@ author2015title/
 │   ├── diagram2.png
 │   ├── diagram3.png
 ├── metadata.yaml
+├── ontology.vpp
 ├── ontology.json
 ├── references.bib
 ```
