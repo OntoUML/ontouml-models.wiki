@@ -43,8 +43,8 @@ It MUST contain the following files and folders:
 - `ontology.vpp`: a file containing the Visual Paradigm project of the ontology
 - `ontology.json`: a file containing the JSON serialization of the ontology exported via the OntoUML Plugin for Visual Paradigm
 - `references.bib`: a file containing the Bibtex citation data for each publication about the ontology
-- `original diagrams/`: a folder containing figures of the diagrams created by the authors of the ontology 
-- `new diagrams/`: a folder containing figures of all diagrams redrawn on Visual Paradigm. 
+- `original diagrams/`: a folder containing figures of the diagrams created by the authors of the ontology (only diagrams that were used)
+- `new diagrams/`: a folder containing figures of all diagrams redrawn on Visual Paradigm (keeping matching names with original ones)
 
 Here is what you ontology directory should look like:
 
@@ -102,7 +102,7 @@ A `metadata.yaml` file must have the following fields:
   * Optional field
   * Examples: `research`, `industry`, `classroom`
 
-* `main-source`: The BibTex id of the main source publication for the ontology, which should be available in `references.bib`
+* `main-source`: The BibTex id of the main source publication for the ontology, which should be available in `references.bib`; use only a single source per folder giving preference for documenting the latest version of the model.
   * Optional field
   * Examples: `nardi2015commitment`
 
