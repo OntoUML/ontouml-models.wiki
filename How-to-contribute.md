@@ -194,6 +194,8 @@ So, please remember to:
 
 * Keep the original language used in the model.
 
+* Add any notes, constraints, and rules present in the original model as notes in the new model.
+
 Frequent questions on recreating ontologies in Visual Paradigm are available [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions).
 
 ## Diagram images
