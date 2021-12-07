@@ -22,7 +22,7 @@
 
 6. Go to: Project > Save > Save as
 
-<img src="https://github.com/Matt-81/.github-images/blob/main/astah2vpp1.png" 
+<img src="https://github.com/Matt-81/.github-images/blob/main/astah2vpp2.png" 
   alt="Astah project to Visual Paradigm Project, Step 3."
   width="400"/>
 
