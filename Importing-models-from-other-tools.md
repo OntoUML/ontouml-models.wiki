@@ -24,6 +24,6 @@
 
 <img src="https://github.com/Matt-81/.github-images/blob/main/astah2vpp2.png" 
   alt="Astah project to Visual Paradigm Project, Step 3."
-  width="300"/>
+  width="200"/>
 
 * **Now you have your `.vpp` file that you can open with your Visual Paradigm Community Edition**
