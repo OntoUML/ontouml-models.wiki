@@ -15,7 +15,7 @@
 
 <img src="https://github.com/Matt-81/.github-images/blob/main/astah2vpp1.png" 
   alt="Astah project to Visual Paradigm Project, Step 2."
-  width="400"/>
+  width="200"/>
 
 * **Notice that you will need at least the "modeler edition" of Visual Paradigm for this**
 * **To generate your file you can use the "modeler edition" with the evaluation license**
