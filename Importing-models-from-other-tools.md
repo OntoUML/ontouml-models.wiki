@@ -1,8 +1,8 @@
 ## astah2vpp
 
-1. Open your [Astah](https://astah.net/) installation
+1. Start your [Astah](https://astah.net/) installation
 2. Open your project
-3. Go to Tools > XML Input & Output > Save as XML project
+3. Go to: Tools > XML Input & Output > Save as XML project
 
 <img src="https://github.com/Matt-81/.github-images/blob/main/astah2vpp0.png" 
   alt="Astah project to Visual Paradigm Project, Step 1."
@@ -10,8 +10,8 @@
 
 **This will generate an XML Metadata Interchange (XMI) file**
 
-4. Go to your [Visual Paradigm](https://www.visual-paradigm.com/) installation
-5. Go to Project > Import > XMI
+4. Start your [Visual Paradigm](https://www.visual-paradigm.com/) installation
+5. Go to: Project > Import > XMI
 
 <img src="https://github.com/Matt-81/.github-images/blob/main/astah2vpp1.png" 
   alt="Astah project to Visual Paradigm Project, Step 2."
@@ -20,7 +20,7 @@
 * **Notice that you will need at least the "modeler edition" of Visual Paradigm for this**
 * **To generate your file you can use the "modeler edition" with the evaluation license**
 
-6. Go to Project > Save > Save as
+6. Go to: Project > Save > Save as
 
 <img src="https://github.com/Matt-81/.github-images/blob/main/astah2vpp1.png" 
   alt="Astah project to Visual Paradigm Project, Step 3."
