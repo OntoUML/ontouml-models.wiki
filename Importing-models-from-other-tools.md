@@ -12,3 +12,6 @@
 * **Notice that you will need at least the "modeler edition" of Visual Paradigm for this.**
 * **To generate your file you can use the "modeler edition" with the evaluation license**
 
+6. Go to Project > Save > Save as
+
+* **Now you have your `.vpp` file that you can open with your Visual Paradigm Community Edition.**
