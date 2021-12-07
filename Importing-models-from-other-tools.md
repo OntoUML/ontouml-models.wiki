@@ -9,5 +9,5 @@
 4. Go to your Visual Paradigm Installation.
 5. Go to Project > Import > XMI
 
-**Notice that you will need at least the "modeler edition" of Visual Paradigm for this.**
-**To generate your file you can use the "modeler edition" with the evaluation license**
+* **Notice that you will need at least the "modeler edition" of Visual Paradigm for this.**
+* **To generate your file you can use the "modeler edition" with the evaluation license**
