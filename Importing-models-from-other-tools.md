@@ -4,6 +4,10 @@
 2. Open your project
 3. Go to Tools > XML Input & Output > Save as XML project
 
+<img src="https://github.com/Matt-81/.github-images/blob/main/astah2vpp0.png" 
+  alt="Astah project to Visual Paradigm Project, Step 1."
+  width="700"/>
+
 **This will generate an XML Metadata Interchange (XMI) file**
 
 4. Go to your [Visual Paradigm](https://www.visual-paradigm.com/) installation
