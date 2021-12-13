@@ -1,6 +1,6 @@
 ## Visual Paradigm Built-in Importing Options
 
-Visual Paradigm Version 16.3 already provide a built-in importation from the following tools and formats:
+Visual Paradigm Version 16.3 already provide built-in importations from the following tools and formats:
 
 * Bizagi
 * Default Diagram Element Format
@@ -27,7 +27,7 @@ However, just the following options are available for the Visual Paradigm Commun
 * Erwin Project (XML)
 * XML
 
-The other importing can be done through the Visual Paradigm Modeler version, which can be freely evaluated. In order to do an importing using one of the restricted options, please start the evaluation period first.
+The other importing can be done through the Visual Paradigm Modeler version, which can be freely evaluated. To import using one of the restricted options, please start the evaluation period first.
 
 ## Importing from Other Editors to Visual Paradigm
 
