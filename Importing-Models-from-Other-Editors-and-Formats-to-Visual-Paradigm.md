@@ -1,28 +1,37 @@
-## General Information About Importing to Visual Paradigm
+## Visual Paradigm Built-in Importing Options
 
-The [Visual Paradigm documentation regarding data importing](https://circle.visual-paradigm.com/docs/export-and-import/importing/) covers the following formats and tools:
+Visual Paradigm Version 16.3 already provide a built-in importation from the following tools and formats:
 
-* BPMN 2.0
 * Bizagi
-* ERwin Data Modeler
-* Microsoft Excel
-* NetBeans 6.x UML diagrams
-* Rational Rhapsody
-* Rational Rose
-* Rational Software Architect DNX
-* Rational Software Architect EMX
+* Default Diagram Element Format
+* Enterprise Architect
+* Erwin Project (XML)
+* Excel
+* MXMI
+* NetBeans UML Project
+* PowerDesigner DataArchitect
+* Rational DNX
+* Rational Model
+* Rational Rhapsody Project
 * Rational System Architect
-* Visio drawing
-* Visual Paradigm project
-* XMI
+* Rose Project
+* Text Based Sequence Diagram
+* Visio
+* Visual Paradigm Project
+* Visual UML
 * XML
 
-For the complete description, please refer to the [Visual Paradigm documentation](https://circle.visual-paradigm.com/docs/export-and-import/importing/). In this document we are going to provide information for the following editors:
+However, just the following options are available for the Visual Paradigm Community version: 
 
-* Astah
-* Enterprise Architect (EA)
+* Default Diagram Element Format
+* Erwin Project (XML)
+* XML
 
-## From Astah to Visual Paradigm
+The other importing can be done through the Visual Paradigm Modeler version, which can be freely evaluated. In order to do an importing using one of the restricted options, please start the evaluation period first.
+
+## Importing from Other Editors to Visual Paradigm
+
+### From Astah to Visual Paradigm
 
 1. Start your [Astah](https://astah.net/) installation
 2. Open your project
@@ -52,4 +61,23 @@ For the complete description, please refer to the [Visual Paradigm documentation
 
 * **Now you have your `.vpp` file that you can open with your Visual Paradigm Community Edition**
 
-## From Enterprise Architect to Visual Paradigm
+## Documentation About Importing to Visual Paradigm
+
+The [Visual Paradigm documentation regarding data importing](https://circle.visual-paradigm.com/docs/export-and-import/importing/) covers the following formats and tools:
+
+* BPMN 2.0
+* Bizagi
+* ERwin Data Modeler
+* Microsoft Excel
+* NetBeans 6.x UML diagrams
+* Rational Rhapsody
+* Rational Rose
+* Rational Software Architect DNX
+* Rational Software Architect EMX
+* Rational System Architect
+* Visio drawing
+* Visual Paradigm project
+* XMI
+* XML
+
+For the complete description, please refer to the [Visual Paradigm documentation](https://circle.visual-paradigm.com/docs/export-and-import/importing/).
