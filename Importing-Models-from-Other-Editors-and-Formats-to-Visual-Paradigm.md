@@ -29,6 +29,8 @@ However, just the following options are available for the Visual Paradigm Commun
 
 The other importing can be done through the Visual Paradigm Modeler version, which can be freely evaluated. To import using one of the restricted options, please start the evaluation period first.
 
+The importing options can be found in the **project** tab, **import** button.
+
 ## Importing from Other Editors to Visual Paradigm
 
 ### From Astah to Visual Paradigm
