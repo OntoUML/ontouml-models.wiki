@@ -1,4 +1,30 @@
-## astah2vpp
+# Importing Models from Other Sources to Visual Paradigm
+
+## General Information About Importing to Visual Paradigm
+
+The [Visual Paradigm documentation regarding data importing](https://circle.visual-paradigm.com/docs/export-and-import/importing/) covers the following formats and tools:
+
+* BPMN 2.0
+* Bizagi
+* ERwin Data Modeler
+* Microsoft Excel
+* NetBeans 6.x UML diagrams
+* Rational Rhapsody
+* Rational Rose
+* Rational Software Architect DNX
+* Rational Software Architect EMX
+* Rational System Architect
+* Visio drawing
+* Visual Paradigm project
+* XMI
+* XML
+
+For the complete description, please refer to the [Visual Paradigm documentation](https://circle.visual-paradigm.com/docs/export-and-import/importing/). In this document we are going to provide information for the following editors:
+
+* Astah
+* Enterprise Architect (EA)
+
+## From Astah to Visual Paradigm
 
 1. Start your [Astah](https://astah.net/) installation
 2. Open your project
@@ -27,3 +53,5 @@
   width="200"/>
 
 * **Now you have your `.vpp` file that you can open with your Visual Paradigm Community Edition**
+
+## From Enterprise Architect to Visual Paradigm
