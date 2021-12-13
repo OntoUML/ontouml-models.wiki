@@ -1,5 +1,3 @@
-# Importing Models from Other Sources to Visual Paradigm
-
 ## General Information About Importing to Visual Paradigm
 
 The [Visual Paradigm documentation regarding data importing](https://circle.visual-paradigm.com/docs/export-and-import/importing/) covers the following formats and tools:
