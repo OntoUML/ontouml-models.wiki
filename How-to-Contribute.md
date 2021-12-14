@@ -216,6 +216,3 @@ Frequent questions on recreating ontologies in Visual Paradigm are available [he
   * DPI: `300`
   * Graphics Antialiasing: `checked`
   * Text Antialiasing: `checked`
- 
-
-* Please reduce the size of original and new diagrams using the [TinyPng](https://tinypng.com/) service.
