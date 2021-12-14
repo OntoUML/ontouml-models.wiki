@@ -37,3 +37,7 @@ Some tools rename the `{readOnly}` constraint to `{frozen}`, in which case `{rea
 For `{essential}`, set the part association end as `{readOnly}`.
 
 For `{inseparable}`, set the whole association end as `{readOnly}`.
+
+### Interpreting Generalization Sets
+
+Do not infer that generalizations from the same class are part of a generalization set just from their diagrammatical representation. In a diagram, a generalization set can be identified when the generalizations that are part of it are clearly indicated with a name or with the generalization set's properties (e.g., isDisjoint, isCovering).
