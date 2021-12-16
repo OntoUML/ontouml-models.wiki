@@ -32,9 +32,10 @@
 
 Each directory regards a single ontology.
 
-The name of this directory should be either:
+The name of this directory must always be in lowercase letters and should be either:
 
 - the 'name of the ontology + year' (e.g. `soccer-ontology2016`), or 
+- the 'name of the ontology' when the development year is unknown (e.g. `soccer-ontology), or 
 - the Google Scholar citation key of the main source publication (e.g. `nardi2015commitment`). 
 
 It MUST contain the following files and folders:
@@ -42,7 +43,7 @@ It MUST contain the following files and folders:
 - `metadata.yaml`: a file containing the metadata on the ontology (see more details below)
 - `ontology.vpp`: a file containing the Visual Paradigm project of the ontology
 - `ontology.json`: a file containing the JSON serialization of the ontology exported via the OntoUML Plugin for Visual Paradigm
-- `references.bib`: a file containing the Bibtex citation data for each publication about the ontology
+- `references.bib`: a file containing the Bibtex citation data for each publication about the ontology. This file is not required for ontologies that were not published.
 - `original diagrams/`: a folder containing figures of the diagrams created by the authors of the ontology (only diagrams that were used)
 - `new diagrams/`: a folder containing figures of all diagrams redrawn on Visual Paradigm (keeping matching names with original ones); you should not use this folder if you have the original ontology in Visual Paradigm already, as it is intended only for ontologies that are being manually replicated
 
@@ -102,7 +103,7 @@ A `metadata.yaml` file must have the following fields:
   * Optional field
   * Examples: `research`, `industry`, `classroom`
 
-* `main-source`: The BibTex id of the main source publication for the ontology, which should be available in `references.bib`; use only a single source per folder giving preference for documenting the latest version of the model.
+* `main-source`: The BibTex id of the main source publication for the ontology, which should be available in `references.bib`; use only a single source per folder giving preference for documenting the latest version of the model. In the case where the Ontology was not published and, consequently, when the ontology does not have references, this field must be left blank.
   * Optional field
   * Examples: `nardi2015commitment`
 
@@ -182,7 +183,7 @@ So, please remember to:
 
 * Not reinterpret the model you are recreating.
 
-* Use the same stereotypes the authors used, with the exception of:
+* Use the same stereotypes the authors used, except for:
   
   * Capitalization differences (e.g. «Subkind» or «SubKind» should be added as «subkind»)
   * Renamed stereotypes (see list [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions#how-do-i-document-stereotypes-that-are-not-part-of-the-current-ontouml-profile))
@@ -197,7 +198,7 @@ So, please remember to:
 
 * Add any notes, constraints, and rules present in the original model as notes in the new model.
 
-* Only assume that a generalization set exists in the original model if it represented as a label or via constraints (`{disjoint, complete }`)
+* Only assume that a generalization set exists in the original model if it is represented as a label or via constraints (`{disjoint, complete }`)
 
 <img src="https://user-images.githubusercontent.com/2519935/141315565-1ee2e7db-25ed-458e-a739-0543f3531063.png" 
   alt="Examples and counterexamples of the representation of generalization sets in OntoUML diagrams."
