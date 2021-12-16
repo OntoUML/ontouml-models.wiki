@@ -188,6 +188,8 @@ So, please remember to:
   * Capitalization differences (e.g. «Subkind» or «SubKind» should be added as «subkind»)
   * Renamed stereotypes (see list [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions#how-do-i-document-stereotypes-that-are-not-part-of-the-current-ontouml-profile))
 
+* Classes or associations without stereotypes must be represented just like they are.
+
 * Keep syntactical and grammatical errors.
 
 * Create only the diagrams created by the authors. If the ontology is presented in a paper, create one diagram per figure containing a fragment of the ontology.
