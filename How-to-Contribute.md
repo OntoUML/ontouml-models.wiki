@@ -44,21 +44,21 @@ It MUST contain the following files and folders:
 - `ontology.vpp`: a file containing the Visual Paradigm project of the ontology
 - `ontology.json`: a file containing the JSON serialization of the ontology exported via the OntoUML Plugin for Visual Paradigm
 - `references.bib`: a file containing the Bibtex citation data for each publication about the ontology. This file is not required for ontologies that were not published.
-- `original diagrams/`: a folder containing figures of the diagrams created by the authors of the ontology (only diagrams that were used)
-- `new diagrams/`: a folder containing figures of all diagrams redrawn on Visual Paradigm (keeping matching names with original ones); you should not use this folder if you have the original ontology in Visual Paradigm already, as it is intended only for ontologies that are being manually replicated
+- `original diagrams/`: a folder containing figures of the diagrams created by the authors of the ontology (only diagrams that were used). Keep the original diagram names whenever available.
+- `new diagrams/`: a folder containing figures of all diagrams redrawn on Visual Paradigm (keeping matching names with original ones). Do not use this folder if you have the original ontology in Visual Paradigm already, as it is intended only for ontologies that are being manually replicated.
 
 Here is what you ontology directory should look like:
 
 ```txt
 author2015title/
 ├── original diagrams/
-│   ├── diagram1.png
-│   ├── diagram2.png
-│   ├── diagram3.png
+│   ├── diagramName1.png
+│   ├── diagramName2.png
+│   ├── diagramName3.png
 ├── new diagrams/
-│   ├── diagram1.png
-│   ├── diagram2.png
-│   ├── diagram3.png
+│   ├── diagramName1.png
+│   ├── diagramName2.png
+│   ├── diagramName3.png
 ├── metadata.yaml
 ├── ontology.vpp
 ├── ontology.json
