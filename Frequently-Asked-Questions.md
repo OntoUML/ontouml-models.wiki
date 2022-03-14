@@ -22,6 +22,7 @@ If you believe some other stereotype mapping should be included in this table, f
 | «highordertype» | «type» |
 | «hou» | «type» |
 | «universal» | «type» |
+| «2ndOT» | «type» |
 
 ### How should I layout a diagram?
 
