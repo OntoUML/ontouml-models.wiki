@@ -1,4 +1,4 @@
-## Tool requirements
+# Tool requirements
 
 * **Visual Paradigm**: A multi-platform modeling tool, in which models should be designed. You can get the community edition of Visual Paradigm [here](https://www.visual-paradigm.com/download/community.jsp).
 
@@ -10,7 +10,7 @@
 
 * **Git Client (OPTIONAL)**: To help you use Git, you can use a desktop client. Good free alternatives are [GitHub Desktop](https://desktop.github.com/) and [GitKraken](https://www.gitkraken.com/download).
 
-## How to submit an ontology
+# How to submit an ontology
 
 1. Fork the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Detailed instructions are available [here](https://docs.github.com/get-started/quickstart/fork-a-repo).
 
@@ -28,7 +28,7 @@
 
 7. A moderator will review your submission and, if it complies with the guidelines listed below, will accept it and merge it into the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
 
-## How to structure an ontology directory
+# How to structure an ontology directory
 
 Each directory regards a single ontology.
 
@@ -65,7 +65,7 @@ author2015title/
 ├── references.bib
 ```
 
-### The ontology metadata file
+## The ontology metadata file
 
 A `metadata.yaml` file must have the following fields:
 
@@ -203,7 +203,22 @@ urls:
   github: "https://github.com/unibz-core/UFO-S"
 ```
 
-### The references file
+### Purpose field
+
+Please take into consideration the following descriptions for choosing the correct allowed value for the ontology's purpose field value:
+
+- **conceptual clarification**: domain representation or documentation, or reference model definition. 
+- **data publication**: can be using semantic web technologies or not. e.g., linked data.
+- **decision support system**: is also software engineering.
+- **example**: an artifitial model for educational or demonstration purposes.
+- **information retrieval**: data annotation, categorization or classification for later information retrivial - is also software engineering.
+- **interoperability**: ontology designed to support interoperability between systems, languages, models, standards.
+- **language engineering**: design of a domain-specific or modelling language.
+- **learning**: self-improvement purposes - learning, teaching, training.
+- **ontological analysis**: knowledge representation languages, systems, standards, vocabularies, laws, definitions, thesauri.
+- **software engineering**: api, database.
+
+## The references file
 
 Here is what the `references.bib` file for the UFO-S ontology would look like:
 
@@ -232,7 +247,7 @@ When listing the references of an ontology, please go through its citations on G
 
 Always document the latest version of the ontology.
 
-## How to recreate an ontology on Visual Paradigm
+# How to recreate an ontology on Visual Paradigm
 
 We want this dataset to be as truthful as possible to the original ontologies. So, please remember to:
 
@@ -267,7 +282,7 @@ Frequent questions on recreating ontologies in Visual Paradigm are available [he
 
 * If the multiplicity on an association end is not visible, it MUST be set to `unspecified` in the recreated diagram.
 
-## Diagram images
+# Diagram images
 
 * Use Visual Paradigm's embedded feature to export diagrams. It can be found on the `Project` > `Export` > `Diagrams as Image`. Please select the following options:
   * Export type: `PNG with Background`
