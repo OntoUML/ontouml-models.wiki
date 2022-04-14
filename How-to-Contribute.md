@@ -207,16 +207,16 @@ urls:
 
 Please take into consideration the following descriptions for choosing the correct allowed value for the ontology's purpose field value:
 
-- **conceptual clarification**: domain representation or documentation, or reference model definition. 
-- **data publication**: can be using semantic web technologies or not. e.g., linked data.
-- **decision support system**: is also software engineering.
-- **example**: an artifitial model for educational or demonstration purposes.
-- **information retrieval**: data annotation, categorization or classification for later information retrivial - is also software engineering.
-- **interoperability**: ontology designed to support interoperability between systems, languages, models, standards.
-- **language engineering**: design of a domain-specific or modelling language.
-- **learning**: self-improvement purposes - learning, teaching, training.
-- **ontological analysis**: knowledge representation languages, systems, standards, vocabularies, laws, definitions, thesauri.
-- **software engineering**: api, database.
+- **conceptual clarification**: the modeler had the objective to represent, define or document a domain, to create a domain ontology or reference model.
+- **data publication**: the modeler had the objective to organize or categorize data to be further publicly published using semantic web technologies (e.g., for linked data) or not (e.g. databases, JSON or XML files).
+- **decision support system**: the modeler aimed at organizing or categorizing data for (manual or automated) inferencing or reasoning purposes. It is a specific type of software engineering purpose.
+- **example**: the modeler created an artificial scoped model for educational, demonstration or exemplification purposes.
+- **information retrieval**: the modeler created the model for using its concepts for annotating or classificating data from other sources or databases, intending to be able to better query and retrive information. It is a specific type of software engineering purpose.
+- **interoperability**: the modeler intended to create an ontology to support interoperability between systems, specifications, languages, standards or other models.
+- **language engineering**: model build with the intention to be used in the design of a domain-specific or modelling language.
+- **learning**: the model was created with knowledge improvement purposes, for learning, teaching, or training the modeling language or technologies.
+- **ontological analysis**: the modeler had the intention to represent existent languages, systems, standards, vocabularies, laws, definitions, or thesauri with the intention to expose or correct possible ontological deficiencies.
+- **software engineering**: model build to describe, design or implement a piece of software, like an API, a database, etc.
 
 ## The references file
 
