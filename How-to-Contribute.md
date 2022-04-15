@@ -20,7 +20,7 @@
 
 4. Commit your local changes.
 
-5. Push your local changes to Github. Instructions are available [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/pushing-changes-to-github)
+5. Push your local changes to GitHub. Instructions are available [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/pushing-changes-to-github)
 
 6. Open a pull request from your fork to the `ontouml-models` repository. Instructions are available [here](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 
@@ -34,9 +34,9 @@ Each directory regards a single ontology.
 
 The name of this directory must always be in lowercase letters and should be either:
 
-- the 'name of the ontology + year' (e.g. `soccer-ontology2016`), or 
-- the 'name of the ontology' when the development year is unknown (e.g. `soccer-ontology), or 
-- the BibTeX citation key of the main source publication (e.g. `nardi2015commitment`). 
+- the 'name of the ontology + year' (e.g., `soccer-ontology2016`), or 
+- the 'name of the ontology' when the development year is unknown (e.g., `soccer-ontology), or 
+- the BibTeX citation key of the main source publication (e.g., `nardi2015commitment`). 
 
 It MUST contain the following files and folders:
 
@@ -208,15 +208,15 @@ urls:
 Please take into consideration the following descriptions for choosing the correct allowed value for the ontology's purpose field value:
 
 - **conceptual clarification**: the modeler had the objective to represent, define or document a domain, to create a domain ontology or reference model.
-- **data publication**: the modeler had the objective to organize or categorize data to be further publicly published using semantic web technologies (e.g., for linked data) or not (e.g. databases, JSON or XML files).
+- **data publication**: the modeler had the objective to organize or categorize data to be further publicly published using semantic web technologies (e.g., for linked data) or not (e.g., databases, JSON, or XML files).
 - **decision support system**: the modeler aimed at organizing or categorizing data for (manual or automated) inferencing or reasoning purposes. It is a specific type of software engineering purpose.
 - **example**: the modeler created an artificial scoped model for educational, demonstration or exemplification purposes.
-- **information retrieval**: the modeler created the model for using its concepts for annotating or classificating data from other sources or databases, intending to be able to better query and retrive information. It is a specific type of software engineering purpose.
-- **interoperability**: the modeler intended to create an ontology to support interoperability between systems, specifications, languages, standards or other models.
+- **information retrieval**: the modeler created the model for using its concepts to annotate or classify data from other sources or databases, intending to be able to better query and retrieve information. It is a specific type of software engineering purpose.
+- **interoperability**: the modeler intended to create an ontology to support interoperability between systems, specifications, languages, standards, or other models.
 - **language engineering**: model build with the intention to be used in the design of a domain-specific or modelling language.
 - **learning**: the model was created with knowledge improvement purposes, for learning, teaching, or training the modeling language or technologies.
 - **ontological analysis**: the modeler had the intention to represent existent languages, systems, standards, vocabularies, laws, definitions, or thesauri with the intention to expose or correct possible ontological deficiencies.
-- **software engineering**: model build to describe, design or implement a piece of software, like an API, a database, etc.
+- **software engineering**: model build to describe, design, or implement a piece of software, like an API, a database, etc.
 
 ## The references file
 
@@ -255,7 +255,7 @@ We want this dataset to be as truthful as possible to the original ontologies. S
 
 * Use the same stereotypes the authors used, except for:
   
-  * Capitalization differences (e.g. «Subkind» or «SubKind» should be added as «subkind»)
+  * Capitalization differences (e.g., «Subkind» or «SubKind» should be added as «subkind»)
   * Renamed stereotypes (see list [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions#how-do-i-document-stereotypes-that-are-not-part-of-the-current-ontouml-profile))
 
 * Classes or associations without stereotypes must be represented just like they are.
@@ -270,7 +270,7 @@ We want this dataset to be as truthful as possible to the original ontologies. S
 
 * Add any notes, constraints, and rules present in the original model as notes in the new model.
 
-* Only assume that a generalization set exists in the original model if it is represented as a label or via constraints (`{disjoint, complete }`)
+* Only assume that a generalization set exists in the original model if it is represented as a label or via constraints (`{disjoint, complete}`)
 
 <img src="https://user-images.githubusercontent.com/2519935/141315565-1ee2e7db-25ed-458e-a739-0543f3531063.png" 
   alt="Examples and counterexamples of the representation of generalization sets in OntoUML diagrams."
