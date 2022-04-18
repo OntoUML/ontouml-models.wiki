@@ -32,11 +32,11 @@
 
 Each directory regards a single ontology.
 
-The name of this directory must always be in lowercase letters and should be either:
+The name of this directory must always be in lowercase letters and should be either (in order of preference):
 
-- the 'name of the ontology + year' (e.g., `soccer-ontology2016`), or 
-- the 'name of the ontology' when the development year is unknown (e.g., `soccer-ontology), or 
-- the BibTeX citation key of the main source publication (e.g., `nardi2015commitment`). 
+- ontology's author name + year + ontology's short name (e.g., `albuquerque2015ontobio`), or
+- ontology's short name + year (e.g., `soccer-ontology2016`), or 
+- ontology's short name, when the development year is unknown (e.g., `soccer-ontology`).
 
 It MUST contain the following files and folders:
 
