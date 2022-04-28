@@ -1,4 +1,13 @@
-## Visual Paradigm Built-in Importing Options
+# Importing Models from Other Editors and Formats to Visual Paradigm
+
+In this page you are going to receive information about migrating models from other modeling editors to Visual Paradigm. This page provides the following information:
+
+  - [Visual Paradigm built-in importing options](#visual-paradigm-built-in-importing-options)
+  - [Importing from other editors to Visual Paradigm](#importing-from-other-editors-to-visual-paradigm)
+    - [From Astah to Visual Paradigm](#from-astah-to-visual-paradigm)
+  - [Documentation about importing to Visual Paradigm](#documentation-about-importing-to-visual-paradigm)
+
+## Visual Paradigm built-in importing options
 
 Visual Paradigm Version 16.3 already provide built-in importations from the following tools and formats:
 
@@ -31,7 +40,7 @@ The other importing can be done through the Visual Paradigm Modeler version, whi
 
 The importing options can be found in the **project** tab, **import** button.
 
-## Importing from Other Editors to Visual Paradigm
+## Importing from other editors to Visual Paradigm
 
 ### From Astah to Visual Paradigm
 
@@ -63,7 +72,7 @@ The importing options can be found in the **project** tab, **import** button.
 
 * **Now you have your `.vpp` file that you can open with your Visual Paradigm Community Edition**
 
-## Documentation About Importing to Visual Paradigm
+## Documentation about importing to Visual Paradigm
 
 The [Visual Paradigm documentation regarding data importing](https://circle.visual-paradigm.com/docs/export-and-import/importing/) covers the following formats and tools:
 

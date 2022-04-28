@@ -1,6 +1,8 @@
-# Frequent Asked Questions the OntoUML/UFO Catalog
+# Frequent Asked Questions (FAQ)
 
-This page intends to provide useful information for anyone who wants to contribute to the OntoUML/UFO Catalog by recreating and sending an ontology, especially the ones from the [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharinghttps://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing).
+This page intends to provide useful information for anyone who wants to contribute to the OntoUML/UFO Catalog by recreating and sending an ontology, especially the ones from the [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharinghttps://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing). 
+
+If you already have the ontology to be migrated in an editable format different from `vpp`, please check the [Importing models from other editors and formats to Visual Paradigm](https://github.com/unibz-core/ontouml-models/wiki/Importing-Models-from-Other-Editors-and-Formats-to-Visual-Paradigm) page.
 
 This document complements the information provided on the page [How to contribute to the OntoUML/UFO Catalog](https://github.com/unibz-core/ontouml-models/wiki/How-to-Contribute). If you have not read the information there presented, please first do it before continuing.
 
