@@ -1,8 +1,22 @@
-# Tool requirements
+# How to contribute to the OntoUML/UFO Catalog
 
-* **Visual Paradigm**: A multi-platform modeling tool, in which models should be designed. You can get the community edition of Visual Paradigm [here](https://www.visual-paradigm.com/download/community.jsp).
+On this page you can find the following content:
 
-* **OntoUML Plugin**: An extension of Visual Paradigm that adds support for OntoUML modeling. You can download the latest version of the plugin [here](https://github.com/OntoUML/ontouml-vp-plugin).
+  - [Tool requirements](#tool-requirements)
+  - [How to submit an ontology](#how-to-submit-an-ontology)
+  - [How to structure an ontology directory](#how-to-structure-an-ontology-directory)
+  - [The ontology metadata file](#the-ontology-metadata-file)
+    - [Metadata general observations](#metadata-general-observations)
+    - [Metadata designedForTask field](#metadata-designedfortask-field)
+  - [The references file](#the-references-file)
+  - [How to recreate an ontology on Visual Paradigm](#how-to-recreate-an-ontology-on-visual-paradigm)
+  - [How to generate the diagrams' images](#how-to-generate-the-diagrams-images)
+
+## Tool requirements
+
+* **Visual Paradigm**: A multi-platform modeling tool, in which the ontology models must be designed. Visual Paradigm provides a free community edition version that can be downloaded [here](https://www.visual-paradigm.com/download/community.jsp).
+
+* **OntoUML Plugin**: An extension of Visual Paradigm that adds support for OntoUML modeling. You can find its download page and installation instructions [here](https://github.com/OntoUML/ontouml-vp-plugin).
 
 * **Git**: A distributed version control system.
 
@@ -10,246 +24,299 @@
 
 * **Git Client (OPTIONAL)**: To help you use Git, you can use a desktop client. Good free alternatives are [GitHub Desktop](https://desktop.github.com/) and [GitKraken](https://www.gitkraken.com/download).
 
-# How to submit an ontology
+## How to submit an ontology
 
 1. Fork the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Detailed instructions are available [here](https://docs.github.com/get-started/quickstart/fork-a-repo).
 
 2. Clone your forked repository into your computer. You can do this via a terminal (instructions [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)) or a Git client.
 
-3. Create your ontology directory according to [these](#how-to-structure-a-model-directory) instructions
+3. Create your ontology directory according to [these](#how-to-structure-a-model-directory) instructions. Always document the latest version of the ontology.
+   * You can contribute by sending us a new ontology already built on the Visual Paradigm, or
+   * you can also help us by sending an ontology from the [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharinghttps://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing).
 
 4. Commit your local changes.
 
-5. Push your local changes to GitHub. Instructions are available [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/pushing-changes-to-github)
+5. Push your local changes to GitHub. Instructions are available [here](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/pushing-changes-to-github).
 
-6. Open a pull request from your fork to the `ontouml-models` repository. Instructions are available [here](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
+6. Open a pull request from your fork to the `ontouml-models` repository. Instructions are available [here](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request). Please create a single pull request per ontology.
 
-    **Please create one pull request per ontology.**
+7. A moderator will review your submission and, if it complies with the guidelines listed below, will accept, and merge it into the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
 
-7. A moderator will review your submission and, if it complies with the guidelines listed below, will accept it and merge it into the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
-
-# How to structure an ontology directory
+## How to structure an ontology directory
 
 Each directory regards a single ontology.
 
 The name of this directory must always be in lowercase letters and should be either (in order of preference):
 
-- ontology's author name + year + ontology's short name (e.g., `albuquerque2015ontobio`), or
-- ontology's short name + year (e.g., `soccer-ontology2016`), or 
-- ontology's short name, when the development year is unknown (e.g., `soccer-ontology`).
+1. ontology's author name + year + ontology's short name (e.g., `albuquerque2015ontobio`), or
+2. ontology's short name + year (e.g., `soccer-ontology2016`), or 
+3. ontology's short name, when the development year is unknown (e.g., `soccer-ontology`).
 
 It MUST contain the following files and folders:
 
-- `metadata.yaml`: a file containing the metadata on the ontology (see more details below)
-- `ontology.vpp`: a file containing the Visual Paradigm project of the ontology
-- `ontology.json`: a file containing the JSON serialization of the ontology exported via the OntoUML Plugin for Visual Paradigm
+- `metadata.yaml`: a file containing the ontology's metadata (see more details about this file [here](#the-ontology-metadata-file)).
+- `ontology.vpp`: a file containing the Visual Paradigm project of the ontology.
 - `references.bib`: a file containing the BibTeX citation data for each publication about the ontology. This file is not required for ontologies that were not published.
 - `original diagrams/`: a folder containing figures of the diagrams created by the authors of the ontology (only diagrams that were used). Keep the original diagram names whenever available.
-- `new diagrams/`: a folder containing figures of all diagrams redrawn on Visual Paradigm (keeping matching names with original ones). Do not use this folder if you have the original ontology in Visual Paradigm already, as it is intended only for ontologies that are being manually replicated.
 
 Here is what your ontology directory should look like:
 
 ```txt
 author2015title/
-├── original diagrams/
-│   ├── diagramName1.png
-│   ├── diagramName2.png
-│   ├── diagramName3.png
-├── new diagrams/
-│   ├── diagramName1.png
-│   ├── diagramName2.png
-│   ├── diagramName3.png
-├── metadata.yaml
-├── ontology.vpp
-├── ontology.json
-├── references.bib
+|   metadata.yaml
+|   ontology.vpp
+|   references.bib
++---original diagrams/
+       diagramName1.png
+       diagramName2.png
+       diagramName3.png
 ```
 
 ## The ontology metadata file
 
-A `metadata.yaml` file must have the following fields:
+The ontology's metadata must be registered by the collaborator in a `metadata.yaml` file, which must have the following fields:
 
 * **`title`**: The title of the ontology as given by its authors or by the documenting person.
   * Mandatory field.
-  * Value must be a string. 
-  * Examples: `UFO-S`, `Common Ontology of Value and Risk`, `Music Ontology Refactored`
+  * The value must be a string. 
+  * Examples: `Common Ontology of Value and Risk`, `Music Ontology Refactored`
     ```yaml
-    title: Common Ontology of Value and Risk.
+    title: Common Ontology of Value and Risk
     ```
 
-* **`created-at`**: The year of the first publication of the ontology. 
+* **`acronym`**: The acronym of the ontology's title as used by its authors.
   * Optional field.
-  * Value must be a positive integer.
+  * The value must be a string.
+  * Examples: `UFO-S`, `RDBS-O`, `OntoVCM`
     ```yaml
-    created-at: 2014
-    ```
+    acronym: OntoVCM
+    ``` 
 
-* **`last-update`**: The year of the most recent publication of the ontology, if different from `created-at`.
+* **`issued`**: The year of the first publication of the ontology. 
   * Optional field.
-  * Value must be a positive integer.
+  * The value must be a positive integer with 4 digits.
     ```yaml
-    last-update: 2018
+    issued: 2014
     ```
 
-* **`domain`**: The list of domains covered in the ontology.
+* **`modified`**: The year of the most recent publication of the ontology.
+  * Optional field.
+  * The value must be a positive integer with 4 digits.
+    ```yaml
+    modified: 2018
+    ```
+
+* **`contributor`**: a list of URIs of anyone who contributed to the development of the model.
+  * Optional field.
+  * Each list entry must be a URI or a URL referencing a single contributor.
+  * Use the contributor's URI provided by [**ORCID**](https://orcid.org/) (preferably), by [DBLP](http://dblp.org/), or by another provider. If there are no URIs that identify the contributor, use the URL of one of hers/his pages (e.g., ResearchGate or LinkedIn).
+    ```yaml
+    contributor:
+     - https://orcid.org/0000-0003-1868-7018
+     - https://dblp.org/pid/253/7047
+    ```
+
+* **`subject`**: The list of domains covered in the ontology.
   * Mandatory field.
   * Each list entry must be a string. Examples: `services`, `value`, `risk`, `music`.
     ```yaml
-    domain:
+    subject:
      - robotics
      - technology
     ```
 
-* **`library-classification`**: Library classification of the main ontology domain using the [Library of Congress Classification System (LCC)](https://www.loc.gov/catdir/cpso/lcco/).
+* **`theme`**: Library classification of the main ontology subject (domain) according to the [Library of Congress Classification System (LCC)](https://www.loc.gov/catdir/cpso/lcco/).
   * Mandatory field.
-  * Allowed values are: `Class A - General Works`, `Class B - Philosophy, Psychology, Religion`, `Class C - Auxiliary Sciences of History`, `Class D - World History and History of Europe, Asia, Africa, Australia, New Zealand, etc.`, `Class E - History of America`, `Class F - History of the Americas`, `Class G - Geography, Anthropology, and Recreation`, `Class H - Social Sciences`, `Class J - Political Science`, `Class K - Law`, `Class L - Education`, `Class M - Music`, `Class N - Fine Arts`, `Class P - Language and Literature`, `Class Q - Science`, `Class R - Medicine`, `Class S - Agriculture`, `Class T - Technology`, `Class U - Military Science`, `Class V - Naval Science`, `Class Z - Bibliography, Library Science, and General Information Resources`.
+  * The allowed values are: `Class A - General Works`, `Class B - Philosophy, Psychology, Religion`, `Class C - Auxiliary Sciences of History`, `Class D - World History and History of Europe, Asia, Africa, Australia, New Zealand, etc.`, `Class E - History of America`, `Class F - History of the Americas`, `Class G - Geography, Anthropology, and Recreation`, `Class H - Social Sciences`, `Class J - Political Science`, `Class K - Law`, `Class L - Education`, `Class M - Music`, `Class N - Fine Arts`, `Class P - Language and Literature`, `Class Q - Science`, `Class R - Medicine`, `Class S - Agriculture`, `Class T - Technology`, `Class U - Military Science`, `Class V - Naval Science`, `Class Z - Bibliography, Library Science, and General Information Resources`.
     ```yaml
-    editorial-notes: Class T - Technology
+    theme: Class T - Technology
     ```
 
-* **`editorial-notes`**: Any notes on the ontology documentation process.
+* **`editorialNote`**: General notes on the ontology documentation process.
   * Optional field.
-  * Value must be a string. 
+  * Any information that you consider important for later users can be registered in this field. There are no restrictions on its use. Note that this field is not a list and, hence, all information must be kept in the same line.
+  * The value must be a string.
     ```yaml
-    editorial-notes: Ontology was originally designed in Portuguese.
+    editorialNote: The ontology was originally designed in Portuguese.
     ```
 
-
-* **`types`**: The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting person. 
+* **`type`**: The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting person. 
   * Mandatory field.
-  * Allowed values are: `core`, `domain`, and `application`.
+  * The allowed values are: `core`, `domain`, and `application`.
     ```yaml
-    types:
+    type:
     - domain
     ```
 
-* **`language`**: The language in which the labels of the ontology are written.
+* **`language`**: The language in which the lexical labels of the ontology (e.g., classes and associations' names) are written.
   * Mandatory field.
-  * This field should use IANA's standard for language tags, which are listed [here](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry). Examples: `en` for English, `pt-br` for Brazilian Portuguese.
+  * This field must use the [IANA Language Sub Tag Registry](https://www.iana.org/assignments/language-subtag-registry/). 
+  * Examples: `en` for English, `pt-br` for Brazilian Portuguese.
     ```yaml
     language: pt-br
     ```
 
-* **`purpose`**: The list of goals that motivated the development of the ontology.
+* **`designedForTask`**: The list of goals that motivated the development of the ontology.
   * Mandatory field.
-  * Allowed values are: `conceptual clarification`, `data publication`, `decision support system`, `example`, `information retrieval`, `interoperability`, `language engineering`, `learning`, `ontological analysis`, `software engineering`.
+  * The allowed values are: `conceptual clarification`, `data publication`, `decision support system`, `example`, `information retrieval`, `interoperability`, `language engineering`, `learning`, `ontological analysis`, and `software engineering`.
+  * For choosing the correct designedForTask value, please refer to their descriptions [available here](#metadata-designedfortask-field).
     ```yaml
-    purpose:
+    designedForTask:
      - conceptual clarification
      - ontological analysis
     ```
 
 * **`context`**: The list of contexts in which the ontology was developed.
   * Mandatory field.
-  * Allowed values are: `research`, `industry`, `classroom`
+  * The allowed values are: `research`, `industry`, `classroom`
     ```yaml
     context: 
      - research.
     ```
 
-* **`main-source`**: The BibTeX key of the main source publication for the ontology, which should be available in `references.bib`; use only a single source per folder giving preference for documenting the latest version of the model. In the case where the Ontology was not published and, consequently, when the ontology does not have references, this field must be left blank.
+* **`source`**: a list of URIs or URLs of the resources that contain or present the ontology.
   * Optional field.
+  * A single entry must be provided for each reference contained in the `references.bib` file (when available). In the case where the Ontology is not published and, consequently, does not have references, this field must be left blank.
+  * Use the source's URI provided by **DOI** (preferably), by DBLP, or by another provider. If there are no URIs that identify the source, preferably use the URL of a page that identifies the source (e.g., in ResearchGate) or, in the last case, use the document's PDF file.
     ```yaml
-    main-source: nardi2015commitment
+    source:
+    - https://doi.org/10.1109/HICSS.2015.453
+    - https://dblp.org/rec/conf/ontobras/AlbuquerqueSJ16 
+    - https://tede.ufam.edu.br/handle/tede/2887
+    - https://www.researchgate.net/profile/Marcos/publication/Novas-Contribuicoes.pdf
     ```
 
-* **`style`**: The list of representation styles adopted in the ontology. 
+* **`conformsTo`**: The list of representation styles adopted in the ontology. 
   * Mandatory field.
-  * Allowed values are: `ontouml` if the ontology was designed only using OntoUML stereotypes; or `ufo` if the ontology was developed by extending UFO concepts.
+  * The allowed values are: `ontouml` if the ontology was designed only using OntoUML stereotypes; or `ufo` if the ontology was developed by extending UFO base categories.
     ```yaml
-    styles:
+    conformsTo:
      - ontouml
     ```
 
-* **`urls`**: An object listing URLs of related resources to the documented ontology.
+* **`landingPage`**: a URI or URL that identifies the ontology.
   * Optional field.
     ```yaml
-    urls: 
-     github: "https://github.com/unibz-core/UFO-S"
-     publication: "http://example.com/UFO-S"
+    landingPage: https://dev.nemo.inf.ufes.br/seon/DPO.html
     ```
 
-In YAML syntax, all members of a list are lines beginning at the same indentation level starting with a `"- "` (a dash and a space). All fields that require insertion of values as lists must follow this syntax.
+* **`license`:** a URI or URL that identifies the ontology's license.
+  * Optional field.
+    ```yaml
+    license: https://creativecommons.org/licenses/by/4.0/
+    ```
 
-Note that optional fields should be kept in the file without any value, as `editorial-note` shown below. Please refrain from using `null` and `""` (empty string).
+An example of a complete and well-formed `metadata.yaml` file can be seen [here](https://raw.githubusercontent.com/unibz-core/ontouml-models/master/amaral2019rot/metadata.yaml).
+<!--- TO DO: Change to the PURL as soon as it is ready --->
+
+### Metadata general observations
+
+In YAML syntax, all members of a list are lines beginning at the same indentation level starting with a `"- "` (a dash and a space). All fields that require the insertion of values as lists must follow this syntax.
+
+Note that optional fields should be kept in the file without any value, as can be seen in the `acronym` field shown in the example below. Please **do not use** `null` and `""` (empty string) in any field.
 
 ```yaml
 title: My Ontology
-created-at: 2013
-editorial-note:  
+acronym:
+issued: 2013
 ```
 
-Here is what the `metadata.yaml` file for the UFO-S ontology would look like:
+A complete `metadata.yaml` file has to look like the one from the [Ontology of Money and Virtual Currencies](https://github.com/unibz-core/money-ontology) represented below:
 
 ```yaml
-title: UFO-S
-created-at: 2013
-last-update: 2015
-domain:
-  - services
-library-classification: Class H - Social Sciences
-editorial-notes: The ontology was documented based on the version on the journal publication.
-types:
-  - core
+title: Reference Ontology of Money and Virtual Currencies
+acronym: ROME
+issued: 2020
+modified:
+contributor:
+ - https://orcid.org/0000-0003-0460-2271
+ - https://orcid.org/0000-0002-5385-5761
+ - https://orcid.org/0000-0002-3452-553X
+ - https://orcid.org/0000-0003-3655-0218
+ - https://orcid.org/0000-0003-0214-8853
+subject:
+ - money
+ - virtual currencies
+ - finance
+theme: Class H - Social Sciences
+editorialNote: The ontology was documented based on the GitHub repository (https://github.com/unibz-core/money-ontology).
+type:
+ - domain
 language: en
-purpose: 
-  - conceptual clarification
+designedForTask:
+ - conceptual clarification
 context:
-  - research
-main-source: nardi2015commitment
-style:
-  - ontouml
-urls:
-  github: "https://github.com/unibz-core/UFO-S"
+ - research
+source:
+ - https://doi.org/10.1007/978-3-030-63479-7_16
+ - https://dblp.org/rec/conf/vmbo/AmaralSGPG20
+ - https://dblp.org/rec/conf/vmbo/AmaralSG21
+conformsTo:
+ - ontouml
+landingPage: https://github.com/unibz-core/money-ontology
+license: https://creativecommons.org/licenses/by/4.0/
 ```
 
-### Purpose field
+### Metadata designedForTask field
 
-Please take into consideration the following descriptions for choosing the correct allowed value for the ontology's purpose field value:
+Please take into consideration the following descriptions for choosing the correct value for the ontology's `designedForTask` metadata field:
 
-- **conceptual clarification**: the modeler had the objective to represent, define or document a domain, to create a domain ontology or reference model.
-- **data publication**: the modeler had the objective to organize or categorize data to be further publicly published using semantic web technologies (e.g., for linked data) or not (e.g., databases, JSON, or XML files).
-- **decision support system**: the modeler aimed at organizing or categorizing data for (manual or automated) inferencing or reasoning purposes. It is a specific type of software engineering purpose.
-- **example**: the modeler created an artificial scoped model for educational, demonstration or exemplification purposes.
-- **information retrieval**: the modeler created the model for using its concepts to annotate or classify data from other sources or databases, intending to be able to better query and retrieve information. It is a specific type of software engineering purpose.
-- **interoperability**: the modeler intended to create an ontology to support interoperability between systems, specifications, languages, standards, or other models.
-- **language engineering**: model build with the intention to be used in the design of a domain-specific or modelling language.
-- **learning**: the model was created with knowledge improvement purposes, for learning, teaching, or training the modeling language or technologies.
-- **ontological analysis**: the modeler had the intention to represent existent languages, systems, standards, vocabularies, laws, definitions, or thesauri with the intention to expose or correct possible ontological deficiencies.
-- **software engineering**: model build to describe, design, or implement a piece of software, like an API, a database, etc.
+- **`conceptual clarification`**: the modeler had the objective to represent, define or document a domain, to create a domain ontology or reference model.
+- **`data publication`**: the modeler had the objective to organize or categorize data to be further publicly published using semantic web technologies (e.g., for linked data) or not (e.g., databases, JSON, or XML files).
+- **`decision support system`**: the modeler aimed at organizing or categorizing data for (manual or automated) inferencing or reasoning purposes. It is a specific type of software engineering purpose.
+- **`example`**: the modeler created an artificial scoped model for educational, demonstration, or exemplification purposes.
+- **`information retrieval`**: the modeler created the model for using its concepts to annotate or classify data from other sources or databases, intending to be able to better query and retrieve information. It is a specific type of software engineering purpose.
+- **`interoperability`**: the modeler intended to create an ontology to support interoperability between systems, specifications, languages, standards, or other models.
+- **`language engineering`**: model built to be used in the design of a domain-specific or modeling language.
+- **`learning`**: the model was created for knowledge improvement purposes, for learning, teaching, or training the modeling language or technologies.
+- **`ontological analysis`**: the modeler had the intention to represent existent languages, systems, standards, vocabularies, laws, definitions, or thesauri to expose or correct possible ontological deficiencies.
+- **`software engineering`**: model build to describe, design, or implement a piece of software, like an API, a database, etc.
 
 ## The references file
+
+All bibliographical references related to the ontology being sent must be presented in a single file named **`references.bib`** using the BibTeX syntax. This file must not be part of a submission of an ontology that has not been published - please do not send files without any content.
+
+When listing the references of an ontology, please go through its citations on [Google Scholar](http://scholar.google.com/) to see if the ontology has updates or extensions by the same authors. Always document the latest version of the ontology.
 
 Here is what the `references.bib` file for the UFO-S ontology would look like:
 
 ```bibtex
-@inproceedings{nardi2013towards,
-  title={Towards a commitment-based reference ontology for services},
-  author={Nardi, Julio Cesar and de Almeida Falbo, Ricardo and Almeida, Jo{\~a}o Paulo A and Guizzardi, Giancarlo and Pires, Lu{\'\i}s Ferreira and van Sinderen, Marten J and Guarino, Nicola},
-  booktitle={2013 17th IEEE International Enterprise Distributed Object Computing Conference},
-  pages={175--184},
-  year={2013},
-  organization={IEEE}
+@inproceedings{amaral2020reference,
+	title        = {A Reference Ontology of Money and Virtual Currencies},
+	author       = {Amaral, Glenda and Prince Sales, Tiago and Guizzardi, Giancarlo and others},
+	year         = 2020,
+	booktitle    = {The Practice of Enterprise Modeling},
+	publisher    = {Springer International Publishing},
+	address      = {Cham},
+	pages        = {228--243},
+	doi          = {10.1007/978-3-030-63479-7_16},
+	isbn         = {978-3-030-63479-7}
 }
-
-@article{nardi2015commitment,
-  title={A commitment-based reference ontology for services},
-  author={Nardi, Julio Cesar and de Almeida Falbo, Ricardo and Almeida, Jo{\~a}o Paulo A and Guizzardi, Giancarlo and Pires, Lu{\'\i}s Ferreira and van Sinderen, Marten J and Guarino, Nicola and Fonseca, Claudenir Morais},
-  journal={Information systems},
-  volume={54},
-  pages={263--288},
-  year={2015},
-  publisher={Elsevier}
+@inproceedings{amaral2020towards,
+	title        = {Towards a reference ontology of money: monetary objects, currencies and related concepts},
+	author       = {Amaral, Glenda and Sales, Tiago Prince and Guizzardi, Giancarlo and others},
+	year         = 2020,
+	booktitle    = {14th International Workshop on Value Modelling and Business Ontologies (VMBO 2020)},
+	volume       = 2574,
+	url          = {http://ceur-ws.org/Vol-2574/short17.pdf}
+}
+@inproceedings{amaral2021towards,
+	title        = {Towards Ontological Foundations for Central Bank Digital Currencies},
+	author       = {Amaral, Glenda and Sales, Tiago Prince and Guizzardi, Giancarlo},
+	year         = 2021,
+	booktitle    = {15th International Workshop on Value Modelling and Business Ontologies (VMBO 2021)},
+	volume       = 2835,
+	url          = {http://ceur-ws.org/Vol-2835/paper9.pdf}
 }
 ```
 
-When listing the references of an ontology, please go through its citations on Google Scholar to see if there are updates or extensions by the same authors. 
+For collecting a BibTeX reference, we recommend the [dblp.org](https://dblp.org) (preferably), its publisher website, or the [Google Scholar](http://scholar.google.com/).
 
-Always document the latest version of the ontology.
+For cleaning up and organizing BibTeX references before including them in the references file, we recommend the [BibTeX Tidy tool](https://flamingtempura.github.io/bibtex-tidy/).
 
-# How to recreate an ontology on Visual Paradigm
+## How to recreate an ontology on Visual Paradigm
 
-We want this dataset to be as truthful as possible to the original ontologies. So, please remember to:
+When recreating an already published ontology, please be aware of the following instructions. We want the OntoUML/UFO Catalog to be as truthful as possible to the original ontologies. So, please remember to:
 
 * Not reinterpret the model you are recreating.
 
@@ -278,11 +345,11 @@ We want this dataset to be as truthful as possible to the original ontologies. S
 
 * If only the label of a generalization set is shown in a diagram, assume that it is `isDisjoint = false` and `isCovering = false`.
 
-Frequent questions on recreating ontologies in Visual Paradigm are available [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions).
-
 * If the multiplicity on an association end is not visible, it MUST be set to `unspecified` in the recreated diagram.
 
-# Diagram images
+Before recreating an ontology in Visual Paradigm, please also read carefully our [Frequent Asked Questions (FAQ) section](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions).
+
+## How to generate the diagrams' images
 
 * Use Visual Paradigm's embedded feature to export diagrams. It can be found on the `Project` > `Export` > `Diagrams as Image`. Please select the following options:
   * Export type: `PNG with Background`
