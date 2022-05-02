@@ -2,15 +2,17 @@
 
 On this page you can find the following content:
 
-  - [Tool requirements](#tool-requirements)
-  - [How to submit an ontology](#how-to-submit-an-ontology)
-  - [How to structure an ontology directory](#how-to-structure-an-ontology-directory)
-  - [The ontology metadata file](#the-ontology-metadata-file)
-    - [Metadata general observations](#metadata-general-observations)
-    - [Metadata designedForTask field](#metadata-designedfortask-field)
-  - [The references file](#the-references-file)
-  - [How to recreate an ontology on Visual Paradigm](#how-to-recreate-an-ontology-on-visual-paradigm)
-  - [How to generate the diagrams' images](#how-to-generate-the-diagrams-images)
+ - [Tool requirements](#tool-requirements)
+ - [How to submit an ontology](#how-to-submit-an-ontology)
+   - [Contributing through GitHub](#contributing-through-github)
+   - [Contributing through the catalog's form](#contributing-through-the-catalogs-form)
+ - [How to structure an ontology directory](#how-to-structure-an-ontology-directory)
+ - [The ontology metadata file](#the-ontology-metadata-file)
+   - [Metadata general observations](#metadata-general-observations)
+   - [Metadata designedForTask field](#metadata-designedfortask-field)
+ - [The references file](#the-references-file)
+ - [How to recreate an ontology on Visual Paradigm](#how-to-recreate-an-ontology-on-visual-paradigm)
+ - [How to generate the diagrams' images](#how-to-generate-the-diagrams-images)
 
 ## Tool requirements
 
@@ -18,13 +20,19 @@ On this page you can find the following content:
 
 * **OntoUML Plugin**: An extension of Visual Paradigm that adds support for OntoUML modeling. You can find its download page and installation instructions [here](https://github.com/OntoUML/ontouml-vp-plugin).
 
-* **Git**: A distributed version control system.
+* **Git (OPTIONAL)**: A distributed version control system.
 
-* **GitHub**: A provider of Internet hosting for software development and version control using Git. You will need a GitHub account to submit your models, which you can create [here](https://github.com/signup).
+* **GitHub (OPTIONAL)**: A provider of Internet hosting for software development and version control using Git. You will need a GitHub account to submit your models, which you can create [here](https://github.com/signup).
 
 * **Git Client (OPTIONAL)**: To help you use Git, you can use a desktop client. Good free alternatives are [GitHub Desktop](https://desktop.github.com/) and [GitKraken](https://www.gitkraken.com/download).
 
 ## How to submit an ontology
+
+You can submit an ontology through [GitHub (preferable)](#contributing-through-github) or through the [catalog's contribution form](#contributing-through-the-catalogs-form).
+
+### Contributing through GitHub
+
+Even though more technical, the contribution through GitHub has advantages and, hence, is preferable. If you have the technical skills for using this channel, please do not refrain from using it. For contributing:
 
 1. Fork the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Detailed instructions are available [here](https://docs.github.com/get-started/quickstart/fork-a-repo).
 
@@ -42,7 +50,13 @@ On this page you can find the following content:
 
 7. A moderator will review your submission and, if it complies with the guidelines listed below, will accept, and merge it into the [`ontouml-models`](https://github.com/unibz-core/ontouml-models) repository. Moderators may ask you to adjust the contents of your submission.
 
+### Contributing through the catalog's form
+
+You can send us an ontology by using the [catalog's contribution form](https://forms.gle/wNSMfaJfkS3hi69o7). The use of the catalog is intended for anyone who wants to contribute in a simplified way.
+
 ## How to structure an ontology directory
+
+*The information contained in this section concerns only submissions through GitHub. If you are using the catalog, you can skip this section*
 
 Each directory regards a single ontology.
 
@@ -206,8 +220,7 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
     license: https://creativecommons.org/licenses/by/4.0/
     ```
 
-An example of a complete and well-formed `metadata.yaml` file can be seen [here](https://raw.githubusercontent.com/unibz-core/ontouml-models/master/amaral2019rot/metadata.yaml).
-<!--- TO DO: Change to the PURL as soon as it is ready --->
+An example of a complete and well-formed `metadata.yaml` file can be seen [here](https://purl.org/ontouml-models/amaral2019rot).
 
 ### Metadata general observations
 
@@ -221,7 +234,7 @@ acronym:
 issued: 2013
 ```
 
-A complete `metadata.yaml` file has to look like the one from the [Ontology of Money and Virtual Currencies](https://github.com/unibz-core/money-ontology) represented below:
+A complete `metadata.yaml` file must look like the one from the [Ontology of Money and Virtual Currencies](https://github.com/unibz-core/money-ontology) represented below:
 
 ```yaml
 title: Reference Ontology of Money and Virtual Currencies
@@ -323,7 +336,7 @@ When recreating an already published ontology, please be aware of the following 
 * Use the same stereotypes the authors used, except for:
   
   * Capitalization differences (e.g., «Subkind» or «SubKind» should be added as «subkind»)
-  * Renamed stereotypes (see list [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions#how-do-i-document-stereotypes-that-are-not-part-of-the-current-ontouml-profile))
+  * Renamed stereotypes (see the list [here](https://github.com/unibz-core/ontouml-models/wiki/Frequently-Asked-Questions#how-do-i-document-stereotypes-that-are-not-part-of-the-current-ontouml-profile))
 
 * Classes or associations without stereotypes must be represented just like they are.
 
