@@ -123,11 +123,12 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
 * **`contributor`**: a list of URIs of anyone who contributed to the development of the model.
   * Optional field.
   * Each list entry must be a URI or a URL referencing a single contributor.
-  * Use the contributor's URI provided by [**ORCID**](https://orcid.org/) (preferably), by [DBLP](http://dblp.org/), or by another provider. If there are no URIs that identify the contributor, use the URL of one of hers/his pages (e.g., ResearchGate or LinkedIn).
+  * Use the contributor's URI provided by [**DBLP**](http://dblp.org/) (preferably), by [ORCID](https://orcid.org/), or by another provider. If there are no URIs that identify the contributor, use the URL of one of hers/his pages (e.g., ResearchGate or LinkedIn).
+  * A list of URIs for each contributor already identified can be seen in [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing) spreadsheet, Author's URI tab.
     ```yaml
     contributor:
-     - https://orcid.org/0000-0003-1868-7018
      - https://dblp.org/pid/253/7047
+     - https://orcid.org/0000-0003-1868-7018     
     ```
 
 * **`subject`**: The list of domains covered in the ontology.
