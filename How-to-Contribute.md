@@ -209,7 +209,7 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
      - ontouml
     ```
 
-* **`landingPage`**: a URI or URL that identifies the ontology, i.e., a Web page that can be navigated to in a Web browser to gain access to the ontology, its distributions and/or additional information.
+* **`landingPage`**: a URL of a web page to gain access to the ontology, its distributions and/or additional information.
   * Optional field.
     ```yaml
     landingPage: https://dev.nemo.inf.ufes.br/seon/DPO.html
