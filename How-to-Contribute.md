@@ -186,7 +186,7 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
   * The allowed values are: `research`, `industry`, `classroom`
     ```yaml
     context: 
-     - research.
+     - research
     ```
 
 * **`source`**: a list of URIs or URLs of the resources that contain or present the ontology.
