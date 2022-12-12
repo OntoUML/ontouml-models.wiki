@@ -217,6 +217,8 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
 
 * **`license`:** a URI or URL that identifies the ontology's license.
   * Optional field.
+  * If your work does not have a license yet, you can use [choosealicense.com](http://choosealicense.com/) for choosing one. 
+  * For a non-restrictive license, we recommend the adoption of the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
     ```yaml
     license: https://creativecommons.org/licenses/by/4.0/
     ```
