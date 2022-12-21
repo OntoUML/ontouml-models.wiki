@@ -1,1 +1,32 @@
-Create.
+# Instructions for the catalog’s Administrators
+
+## How to generate the ttl files?
+
+### Descriptions
+
+A catalog’s administrator is responsible for the generation of the ttl files that compose the catalog from the files received from a collaborator. These files are:
+
+* `ontology.ttl`: generated from the `ontology.json` file
+* `metadata.ttl`: generated from the `metadata.yaml` file
+* `catalog.ttl`: generated aggregating information from the `ontology.ttl` files from all datasets of the catalog.
+* `catalog-metadata.ttl`: generated aggregating information from the `metadata.ttl` files from all datasets of the catalog. 
+
+For their generation, please proceed with the instructions provided below.
+
+### Instructions
+
+Clone the repositories [ontouml-models](https://github.com/unibz-core/ontouml-models.git) and [ontouml-js](https://github.com/OntoUML/ontouml-js.git) into the same folder. I.e., the folder’s structure must be:
+
+```
+My_folder/
++---ontouml-js/
++---ontouml-models/
+```
+
+At the `ontouml-js` folder, check-out the [ontouml2owl-batch](https://github.com/OntoUML/ontouml-js/tree/ontouml2owl-batch) branch.
+At a terminal, execute the following command line for running instructions for all datasets in the catalog.
+
+```shell
+npm run test 
+```
+Note that you must have [node-js](https://nodejs.org/en/download/) installed for executing the command above.
