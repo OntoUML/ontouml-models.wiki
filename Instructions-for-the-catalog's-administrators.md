@@ -30,3 +30,7 @@ At a terminal, execute the following command line for running instructions for a
 npm run test 
 ```
 Note that you must have [node-js](https://nodejs.org/en/download/) installed for executing the command above.
+
+## Tools for ensuring the catalog quality
+
+The [ontouml-models-tools](https://github.com/unibz-core/ontouml-models-tools) was created with the intention to provide different tools for improving the quality of the catalog. Please access it for more information about its usage and features.
