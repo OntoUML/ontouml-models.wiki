@@ -64,14 +64,15 @@ Do not infer that generalizations from the same class are part of a generalizati
 
 According to the [UML Specification](https://www.omg.org/spec/UML/2.5.1/About-UML/), when generalization relationship lines are named, that name designates a Generalization Set to which the Generalization belongs. If there are no labels on the Generalization arrows, it cannot be determined from the diagram whether there are any Generalization Sets in the model.
 
-## When documenting an ontology, how to represent classes with names like "UFO::Endurant"?
+## When documenting an ontology, how to represent imported classes? (e.g., classes with names like "UFO::Endurant")
 
 In UML, classes from packages different than the one being viewed are represented with their package's name before the class's name followed by a double colon ("::"). I.e., the nomenclature of "UFO::Endurant" indicates that it is the class "Endurant", defined in the package "UFO" and imported into the current package being exhibited.
 
 For documenting an ontology with imported classes, you must **not** write the package name and double colon in the class's name field. You must represent it by creating the class into a different package. This can be done following this procedure:
 1. In the Visual Paradigm "Model Explorer", right click the higher level item (which has the name of the model) and select "Model Element > Package". 
-2. A new package will be created and a pop-up named "Package Specification" will be opened for inserting the package's name. As an example, for the class "UFO::Endurant", please set the name "UFO" and press OK.
-3. At the same visualization ("Model Explorer"), right click the created package (e.g., "UFO") and create a new class on it (e.g., "Endurant"). For doing that, select "Model Element > Class" and enter the class's name into the pop-up ("Class Specification") that will appear.
-4. Finally, still using the "Model Explorer", drag and drop the created class from its package to the desired diagram in which it will be represented. This step is the class importation.
-5. For visually representing imported classes, right click an empty spot in the diagram being viewed and select "Presentation Options > Class Display Options > When Different From View".
+2. A new package will be created and a pop-up named "Package Specification" will be opened to give the name to the package. As an example, for the class "UFO::Endurant", please set the name "UFO" and press OK.
+3. At the same visualization ("Model Explorer"), right click the created package (e.g., "UFO") and create a new class on it (e.g., "Endurant"). To do so, select "Model Element > Class" and enter the class's name into the new pop-up ("Class Specification").
+4. Finally, still using the "Model Explorer", drag and drop the created class from its package to the desired diagram in which it will be represented. 
+This will import the class into the diagram.
+5. For visually represent imported classes, right click an empty spot in the diagram being viewed and select "Presentation Options > Class Display Options > When Different From View".
 
