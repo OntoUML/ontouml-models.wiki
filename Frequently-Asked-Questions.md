@@ -15,6 +15,7 @@ Here you are going to find answers for the following questions:
   - [How to interpret the {frozen} constraint on attributes and relation ends?](#how-to-interpret-the-frozen-constraint-on-attributes-and-relation-ends)
   - [How to interpret the {essential} and {inseparable} constraints on compositions and aggregations?](#how-to-interpret-the-essential-and-inseparable-constraints-on-compositions-and-aggregations)
   - [How to interpret Generalization Sets?](#how-to-interpret-generalization-sets)
+  - [When documenting an ontology, how to represent classes with names like "UFO::Endurant"?](#when-documenting-an-ontology-how-to-represent-classes-with-names-like-ufoendurant)
 
 ## How do I interpret the direction of relations when documenting an ontology?
 
