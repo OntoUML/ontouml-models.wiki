@@ -106,7 +106,7 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
     acronym: OntoVCM
     ``` 
 
-* **`issued`**: The year of the first publication of the ontology. 
+* **`issued`**: The year of the first publication of the ontology specified in UFO or OntoUML.
   * Optional field.
   * The value must be a positive integer with 4 digits.
     ```yaml
