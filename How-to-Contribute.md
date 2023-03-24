@@ -106,14 +106,16 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
     acronym: OntoVCM
     ``` 
 
-* **`issued`**: The year of the first publication of the ontology specified in UFO or OntoUML.
+* **`issued`**: The year of the first publication of the UFO or OntoUML ontology.
+  * If the ontology was first released using another formalization language, report the case in the `editorialNote` field.
   * Optional field.
   * The value must be a positive integer with 4 digits.
     ```yaml
     issued: 2014
     ```
 
-* **`modified`**: The year of the most recent publication of the ontology. Must be used only when the issued version was modified.
+* **`modified`**: The year of the most recent publication of the ontology.
+  * Must be used only when the issued version was modified.
   * Optional field.
   * The value must be a positive integer with 4 digits.
     ```yaml
@@ -123,7 +125,7 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
 * **`contributor`**: a list of URIs of anyone who contributed to the development of the model.
   * Optional field.
   * Each list entry must be a URI or a URL referencing a single contributor.
-  * Use the contributor's URI provided by [**DBLP**](http://dblp.org/) (preferably), by [ORCID](https://orcid.org/), or by another provider. If there are no URIs that identify the contributor, use the URL of one of hers/his pages (e.g., ResearchGate or LinkedIn).
+  * Use the contributor's URI provided by [**DBLP**](http://dblp.org/) (preferably), by [ORCID](https://orcid.org/), or by another provider. If there are no URIs that identify the contributor, use the URL of one of hers/his pages (e.g., ResearchGate or LinkedIn). Strings are not allowed in any case.
   * A list of URIs for each contributor already identified can be seen in [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing) spreadsheet, Author's URI tab.
     ```yaml
     contributor:
@@ -192,6 +194,7 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
 * **`source`**: a list of URIs or URLs of the resources that contain or present the ontology.
   * Optional field.
   * A single entry must be provided for each reference contained in the `references.bib` file (when available). In the case where the Ontology is not published and, consequently, does not have references, this field must be left blank.
+  * If the ontology was previously published using a representation language different than UFO or OntoUML, the related references can be here added.
   * Use the source's URI provided by **DOI** (preferably), by DBLP, or by another provider. If there are no URIs that identify the source, preferably use the URL of a page that identifies the source (e.g., in ResearchGate) or, in the last case, use the document's PDF file.
     ```yaml
     source:
