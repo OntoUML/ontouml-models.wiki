@@ -42,6 +42,11 @@ If you believe that some other stereotype mapping should be included in this tab
 | «hou» | «type» |
 | «universal» | «type» |
 | «2ndOT» | «type» |
+| «relatorKind» | «relator» |
+| «modeKind» | «mode» |
+| «quantityKind» | «quantity» |
+| «collectiveKind» | «collective» |
+| «qualityKind» | «quality» |
 
 ## How should I layout a diagram?
 
