@@ -113,7 +113,7 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
     issued: 2014
     ```
 
-* **`modified`**: The year of the most recent publication of the ontology.
+* **`modified`**: The year of the most recent publication of the ontology. Must be used only when the issued version was modified.
   * Optional field.
   * The value must be a positive integer with 4 digits.
     ```yaml
