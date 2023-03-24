@@ -1,5 +1,9 @@
 # Instructions for the catalog’s Administrators
 
+## General instructions
+
+The catalog master branch cannot have incomplete data at any moment. So every modification that has an impact on it must be done in specific branches and can only be uploaded to the master branch with the generation of the derived data.
+
 ## How to generate the ttl files?
 
 ### Descriptions
