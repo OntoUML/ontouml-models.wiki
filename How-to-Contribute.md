@@ -133,11 +133,11 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
      - https://orcid.org/0000-0003-1868-7018     
     ```
 
-* **`subject`**: The list of domains covered in the ontology.
+* **`keyword`**: The list of domains covered in the ontology.
   * Mandatory field.
   * Each list entry must be a string. Examples: `services`, `value`, `risk`, `music`.
     ```yaml
-    subject:
+    keyword:
      - robotics
      - technology
     ```
@@ -157,11 +157,11 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
     editorialNote: The ontology was originally designed in Portuguese.
     ```
 
-* **`type`**: The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting person. 
+* **`ontologyType`**: The list of types that apply to the ontology, either claimed by the authors or assessed by the documenting person. 
   * Mandatory field.
   * The allowed values are: `core`, `domain`, and `application`.
     ```yaml
-    type:
+    ontologyType:
     - domain
     ```
 
@@ -204,11 +204,12 @@ The ontology's metadata must be registered by the collaborator in a `metadata.ya
     - https://www.researchgate.net/profile/Marcos/publication/Novas-Contribuicoes.pdf
     ```
 
-* **`conformsTo`**: The list of representation styles adopted in the ontology. 
+* **`representationStyle`**: The list of representation styles adopted in the ontology. 
   * Mandatory field.
+  * A representation style option must be selected only when a relevant amount of elements in the ontology uses it.
   * The allowed values are: `ontouml` if the ontology was designed only using OntoUML stereotypes; or `ufo` if the ontology was developed by extending UFO base categories.
     ```yaml
-    conformsTo:
+    representationStyle:
      - ontouml
     ```
 
@@ -253,13 +254,13 @@ contributor:
  - https://orcid.org/0000-0002-3452-553X
  - https://orcid.org/0000-0003-3655-0218
  - https://orcid.org/0000-0003-0214-8853
-subject:
+keyword:
  - money
  - virtual currencies
  - finance
 theme: Class H - Social Sciences
 editorialNote: The ontology was documented based on the GitHub repository (https://github.com/unibz-core/money-ontology).
-type:
+ontologyType:
  - domain
 language: en
 designedForTask:
@@ -270,7 +271,7 @@ source:
  - https://doi.org/10.1007/978-3-030-63479-7_16
  - https://dblp.org/rec/conf/vmbo/AmaralSGPG20
  - https://dblp.org/rec/conf/vmbo/AmaralSG21
-conformsTo:
+representationStyle:
  - ontouml
 landingPage: https://github.com/unibz-core/money-ontology
 license: https://creativecommons.org/licenses/by/4.0/
