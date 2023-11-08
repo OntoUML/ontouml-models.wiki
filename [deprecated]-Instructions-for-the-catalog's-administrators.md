@@ -33,7 +33,10 @@ At a terminal, execute the following command line for running instructions for a
 ```shell
 npm run test 
 ```
-Note that you must have [node-js](https://nodejs.org/en/download/) installed for executing the command above.
+Note that you must have [node-js](https://nodejs.org/en/download/) installed for executing the command above. If you are having problems with dependencies, try:
+```shell
+npm install --save-dev @babel/plugin-transform-runtime --legacy-peer-deps
+```
 
 ## Tools for ensuring the catalog quality
 
