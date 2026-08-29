@@ -1,5 +1,7 @@
 # How to contribute to the OntoUML/UFO Catalog
 
+> **Archived on 29 August 2026.** The operational requirements below are historical and have been superseded by the [current contribution and support guide](https://github.com/OntoUML/ontouml-models/blob/master/documentation/contributing.md). They are preserved for context and should not be used as the current submission contract.
+
 On this page you can find the following content:
 
  - [Tool requirements](#tool-requirements)
@@ -40,7 +42,7 @@ Even though more technical, the contribution through GitHub has advantages and, 
 
 3. Create your ontology directory according to [these](#how-to-structure-a-model-directory) instructions. Always document the latest version of the ontology.
    * You can contribute by sending us a new ontology already built on the Visual Paradigm, or
-   * you can also help us by sending an ontology from the [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharinghttps://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing).
+   * you can also help us by sending an ontology from the [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing).
 
 4. Commit your local changes.
 

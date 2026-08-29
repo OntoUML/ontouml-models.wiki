@@ -1,5 +1,7 @@
 # Importing Models from Other Editors and Formats to Visual Paradigm
 
+> **Historical, version-specific guidance (Wiki snapshot dated 8 November 2023).** The procedures below describe Visual Paradigm 16.3 and may not match current product features, editions, or licensing. Use the [current contribution guide](https://github.com/OntoUML/ontouml-models/blob/master/documentation/contributing.md) for repository submissions. A versioned copy with provenance is available in the [tracked historical reference](https://github.com/OntoUML/ontouml-models/blob/master/documentation/historical/importing-models-to-visual-paradigm.md).
+
 In this page you are going to receive information about migrating models from other modeling editors to Visual Paradigm. This page provides the following information:
 
   - [Visual Paradigm built-in importing options](#visual-paradigm-built-in-importing-options)

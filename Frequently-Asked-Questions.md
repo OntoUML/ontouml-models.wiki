@@ -1,10 +1,12 @@
 # Frequent Asked Questions (FAQ)
 
-This page intends to provide useful information for anyone who wants to contribute to the OntoUML/UFO Catalog by recreating and sending an ontology, especially the ones from the [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharinghttps://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing). 
+> **Historical guidance (Wiki snapshot dated 8 November 2023).** This page preserves earlier model-reconstruction advice and has not been revalidated as current curation policy. Use the [current contribution guide](https://github.com/OntoUML/ontouml-models/blob/master/documentation/contributing.md) for submissions and support. A versioned copy with provenance is available in the [tracked historical reference](https://github.com/OntoUML/ontouml-models/blob/master/documentation/historical/model-reconstruction.md).
 
-If you already have the ontology to be migrated in an editable format different from `vpp`, please check the [Importing models from other editors and formats to Visual Paradigm](https://github.com/unibz-core/ontouml-models/wiki/Importing-Models-from-Other-Editors-and-Formats-to-Visual-Paradigm) page.
+This page intends to provide useful information for anyone who wants to contribute to the OntoUML/UFO Catalog by recreating and sending an ontology, especially the ones from the [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing).
 
-This document complements the information provided on the page [How to contribute to the OntoUML/UFO Catalog](https://github.com/unibz-core/ontouml-models/wiki/How-to-Contribute). If you have not read the information there presented, please first do it before continuing.
+If you already have the ontology to be migrated in an editable format different from `vpp`, please check the [Importing models from other editors and formats to Visual Paradigm](https://github.com/OntoUML/ontouml-models/wiki/Importing-Models-from-Other-Editors-and-Formats-to-Visual-Paradigm) page.
+
+This document complements the [current contribution and support guide](https://github.com/OntoUML/ontouml-models/blob/master/documentation/contributing.md). If you have not read that guide, please do so before continuing.
 
 Here you are going to find answers for the following questions:
 
@@ -33,7 +35,7 @@ In 2018, changes were introduced to OntoUML allowing for non-sortal classes to h
 
 Some stereotypes have been spelled in different ways throughout diverse publications, especially for concepts that were yet to be developed. For consistency, document every stereotype like the one presented in the original source files except for the ones listed in the table below.
 
-If you believe that some other stereotype mapping should be included in this table, feel free to open an [issue](https://github.com/unibz-core/ontouml-models/issues) reporting your suggestion.
+If you believe that some other stereotype mapping should be included in this table, feel free to open an [issue](https://github.com/OntoUML/ontouml-models/issues) reporting your suggestion.
 
 | Original Stereotype | Translation into Current Profile |
 |---------------------|----------------------------------|
@@ -80,4 +82,3 @@ For documenting an ontology with imported classes, you must **not** write the pa
 4. Finally, still using the "Model Explorer", drag and drop the created class from its package to the desired diagram in which it will be represented. 
 This will import the class into the diagram.
 5. For visually represent imported classes, right click an empty spot in the diagram being viewed and select "Presentation Options > Class Display Options > When Different From View".
-
