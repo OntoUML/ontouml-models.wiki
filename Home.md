@@ -13,7 +13,8 @@ Current guidance is maintained with the repository so that it can be reviewed al
 
 ## Historical Wiki material
 
-The pages retained in this Wiki document earlier reconstruction and editor-specific practices. They are historical references, not the current contribution or automation contract:
+> [!WARNING]
+> The pages retained in this Wiki document earlier reconstruction and editor-specific practices. They are historical references, not the current contribution or automation contract. Follow the current tracked documentation above first.
 
 <!-- * [How to Contribute](https://github.com/unibz-core/ontouml-models/wiki/How-to-Contribute) -->
 * [Frequently Asked Questions (FAQ)](https://github.com/OntoUML/ontouml-models/wiki/Frequently-Asked-Questions)

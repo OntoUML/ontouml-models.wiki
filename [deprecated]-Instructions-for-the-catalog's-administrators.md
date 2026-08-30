@@ -1,5 +1,6 @@
 # Instructions for the catalog’s Administrators
 
+> [!WARNING]
 > **Archived on 29 August 2026.** The npm/`ontouml-js` procedure below is historical and has been superseded by the current [script index](https://github.com/OntoUML/ontouml-models/blob/master/scripts/README.md), [submission-processing guide](https://github.com/OntoUML/ontouml-models/blob/master/scripts/process-new-model-submission.md), and [release guide](https://github.com/OntoUML/ontouml-models/blob/master/scripts/generate-release-file.md). The original procedure is preserved for context.
 
 ## General instructions

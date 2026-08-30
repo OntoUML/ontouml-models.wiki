@@ -1,5 +1,6 @@
 # How to contribute to the OntoUML/UFO Catalog
 
+> [!WARNING]
 > **Archived on 29 August 2026.** The operational requirements below are historical and have been superseded by the [current contribution and support guide](https://github.com/OntoUML/ontouml-models/blob/master/documentation/contributing.md). They are preserved for context and should not be used as the current submission contract.
 
 On this page you can find the following content:

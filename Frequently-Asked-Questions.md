@@ -1,5 +1,6 @@
 # Frequent Asked Questions (FAQ)
 
+> [!WARNING]
 > **Historical guidance (Wiki snapshot dated 8 November 2023).** This page preserves earlier model-reconstruction advice and has not been revalidated as current curation policy. Use the [current contribution guide](https://github.com/OntoUML/ontouml-models/blob/master/documentation/contributing.md) for submissions and support. A versioned copy with provenance is available in the [tracked historical reference](https://github.com/OntoUML/ontouml-models/blob/master/documentation/historical/model-reconstruction.md).
 
 This page intends to provide useful information for anyone who wants to contribute to the OntoUML/UFO Catalog by recreating and sending an ontology, especially the ones from the [List of UFO and OntoUML Ontology Models](https://docs.google.com/spreadsheets/d/1JXEA3k58yAkV_jbmEc7HP9QK7RgZC5Jk1y8MR7ylFyQ/edit?usp=sharing).
